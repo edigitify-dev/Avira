@@ -1,7 +1,7 @@
 import { EditableText, EditableLink } from "@/components/cms/Editable";
 import { Section } from "@/components/Section";
 import { StaggerItem } from "@/components/motion/StaggerItem";
-import { GeometryPattern } from "@/components/home/GeometryPattern";
+import { HeroIcon } from "@/components/home/HeroIcon";
 
 export function Hero() {
   return (
@@ -13,8 +13,8 @@ export function Hero() {
       className="isolate grid grid-cols-2 items-center gap-x-8 gap-y-12 overflow-hidden lg:min-h-[46rem] lg:grid-cols-12 lg:gap-8"
     >
       <StaggerItem variant="scaleIn" className="lg:col-span-3 lg:self-start">
-        <div className="mx-auto w-full max-w-48 text-forest sm:max-w-60 lg:-mt-6 lg:max-w-72">
-          <GeometryPattern variant="fold" />
+        <div className="mx-auto flex aspect-square w-full max-w-48 items-center justify-center text-forest/85 sm:max-w-60 lg:-mt-6 lg:max-w-72">
+          <HeroIcon variant="balance" className="size-32 sm:size-40 lg:size-48" />
         </div>
       </StaggerItem>
 
@@ -30,8 +30,8 @@ export function Hero() {
       </StaggerItem>
 
       <StaggerItem variant="scaleIn" className="lg:col-span-3 lg:self-end lg:pt-24">
-        <div className="mx-auto w-full max-w-48 text-forest sm:max-w-60 lg:max-w-72">
-          <GeometryPattern variant="halo" />
+        <div className="mx-auto flex aspect-square w-full max-w-48 items-center justify-center text-forest/85 sm:max-w-60 lg:max-w-72">
+          <HeroIcon variant="advocacy" className="size-32 sm:size-40 lg:size-48" />
         </div>
       </StaggerItem>
     </Section>

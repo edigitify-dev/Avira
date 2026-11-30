@@ -1,7 +1,7 @@
 import { EditableText } from "@/components/cms/Editable";
 import { Section } from "@/components/Section";
 import { StaggerItem } from "@/components/motion/StaggerItem";
-import { AboutPattern } from "@/components/about/AboutPattern";
+import { AboutIcon } from "@/components/about/AboutIcon";
 
 export function OurStorySection() {
   return (
@@ -25,8 +25,8 @@ export function OurStorySection() {
       </StaggerItem>
 
       <StaggerItem variant="scaleIn" className="flex flex-col items-center">
-        <div className="aspect-square w-full max-w-lg text-forest">
-          <AboutPattern variant="rosette" />
+        <div className="flex w-full max-w-lg items-center justify-center text-forest/85">
+          <AboutIcon variant="legacy" className="size-56 sm:size-72 lg:size-80" />
         </div>
 
         <div className="mt-6 flex items-baseline justify-center gap-4">

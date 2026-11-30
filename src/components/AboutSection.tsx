@@ -1,7 +1,7 @@
 import { EditableText, EditableLink } from "@/components/cms/Editable";
 import { Section } from "@/components/Section";
 import { StaggerItem } from "@/components/motion/StaggerItem";
-import { GeometryPattern } from "@/components/home/GeometryPattern";
+import { HeroIcon } from "@/components/home/HeroIcon";
 
 export function AboutSection() {
   return (
@@ -25,8 +25,8 @@ export function AboutSection() {
       </StaggerItem>
 
       <StaggerItem variant="scaleIn" className="relative flex items-center justify-center">
-        <div className="flex aspect-square w-full max-w-lg items-center justify-center text-forest">
-          <GeometryPattern variant="balance" />
+        <div className="flex aspect-square w-full max-w-lg items-center justify-center text-forest/85">
+          <HeroIcon variant="counsel" className="size-56 sm:size-72 lg:size-80" />
         </div>
       </StaggerItem>
     </Section>
