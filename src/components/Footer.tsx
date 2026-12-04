@@ -30,16 +30,16 @@ export function Footer() {
       as="footer"
       stagger
       staggerChildren={0.1}
-      className="bg-slate px-6 pb-8 pt-20 text-cream sm:px-16"
+      className="site-typography bg-slate px-6 pb-8 pt-20 text-cream sm:px-16"
     >
-      <div className="grid gap-12 sm:grid-cols-2 lg:grid-cols-5">
+      <div className="grid gap-12 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-[1.15fr_0.8fr_1.25fr_1.1fr_1fr] xl:gap-8 2xl:gap-12">
         <StaggerItem>
           <EditableImage contentId="components-Footer-1" scope="site"
             src="/logo.png"
             alt="Avira Law"
-            width={200}
-            height={100}
-            className="h-16 w-auto brightness-0 invert"
+            width={240}
+            height={120}
+            className="h-20 w-auto brightness-0 invert sm:h-24"
           />
           <p className="mt-4 max-w-xs font-sans text-sm leading-6 text-cream/60"><EditableText id="components-Footer-2" scope="site">{"Strategic legal counsel for modern businesses — clear, responsive, and always in your corner."}</EditableText></p>
           <EditableLink contentId="components-Footer-3" scope="site"
@@ -84,9 +84,9 @@ export function Footer() {
         <StaggerItem>
           <p className="font-sans text-xs font-medium uppercase tracking-[0.15em] text-cream/40"><EditableText id="components-Footer-11" scope="site">{"Contact"}</EditableText></p>
           <ul className="mt-5 flex flex-col gap-3 font-sans text-sm text-cream/70">
-            <li className="flex items-center gap-3">
+            <li className="flex min-w-0 items-center gap-3">
               <Mail className="h-4 w-4 shrink-0 text-rust" strokeWidth={1.5} />
-              <EditableLink contentId="components-Footer-12" scope="site" href="mailto:info@aviralaw.com" className="transition-colors hover:text-cream"><EditableText id="components-Footer-13" scope="site">{"info@aviralaw.com"}</EditableText></EditableLink>
+              <EditableLink contentId="components-Footer-12" scope="site" href="mailto:info@aviralaw.com" className="min-w-0 break-words transition-colors hover:text-cream"><EditableText id="components-Footer-13" scope="site">{"info@aviralaw.com"}</EditableText></EditableLink>
             </li>
             <li className="flex items-center gap-3">
               <Phone className="h-4 w-4 shrink-0 text-rust" strokeWidth={1.5} />

@@ -19,7 +19,7 @@ export function Hero() {
       </StaggerItem>
 
       <StaggerItem className="order-first col-span-2 lg:order-none lg:col-span-6">
-        <h1 className="font-serif text-2xl leading-[1.35] text-ink sm:text-3xl lg:text-[2.75rem] lg:leading-[1.22]"><EditableText id="components-Hero-1">{"Avira stands for strength and resolve - qualities reflected in clear thinking, sound judgment and purposeful advocacy."}</EditableText></h1>
+        <h1 className="font-serif text-2xl leading-[1.35] text-ink sm:text-3xl lg:text-[3.25rem] lg:leading-[1.22]"><EditableText id="components-Hero-1">{"Avira stands for strength and resolve - qualities reflected in clear thinking, sound judgment and purposeful advocacy."}</EditableText></h1>
         <div className="mt-10 flex items-center">
           <EditableLink contentId="components-Hero-2" nextLink
             href="/about"

@@ -55,7 +55,7 @@ export function ContactPage() {
   }
 
   return (
-    <main className="relative isolate flex min-h-dvh flex-col overflow-hidden bg-cream text-ink">
+    <main className="site-typography relative isolate flex min-h-dvh flex-col overflow-hidden bg-cream text-ink">
       {/* ── Content ── */}
       <div className="relative section-gutter mx-auto grid w-full flex-1 items-center gap-12 px-6 pb-4 pt-32 sm:px-16 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-16 lg:pt-36">
         {/* Left — editorial */}
@@ -66,7 +66,7 @@ export function ContactPage() {
           className="flex flex-col gap-10"
         >
           <StaggerItem className="flex flex-col gap-6">
-            <h1 className="font-serif text-[2.5rem] leading-[1.08] text-ink sm:text-[3.2rem] lg:text-[3.6rem]"><EditableText id="components-contact-ContactPage-1">{"Contact Us"}</EditableText></h1>
+            <h1 className="font-serif text-[3rem] leading-[1.08] text-ink sm:text-[3.75rem] lg:text-6xl"><EditableText id="components-contact-ContactPage-1">{"Contact Us"}</EditableText></h1>
             <p className="max-w-md font-sans text-base leading-7 text-ink/80"><EditableText id="components-contact-ContactPage-2">{"For new matters and general enquiries, please get in touch:"}</EditableText></p>
           </StaggerItem>
 
@@ -106,7 +106,7 @@ export function ContactPage() {
               {/* Card header */}
               <div className="flex flex-wrap items-start justify-between gap-4">
                 <div>
-                  <h2 className="font-serif text-[1.8rem] leading-tight sm:text-[2.15rem]"><EditableText id="components-contact-ContactPage-12">{"Send an Enquiry"}</EditableText></h2>
+                  <h2 className="font-serif text-3xl leading-tight sm:text-4xl"><EditableText id="components-contact-ContactPage-12">{"Send an Enquiry"}</EditableText></h2>
                 </div>
               </div>
 
@@ -120,8 +120,8 @@ export function ContactPage() {
                     className="flex min-h-[26rem] flex-col justify-center gap-5"
                   >
                     <span className="block h-px w-10 bg-[#1F2B2A]/30" />
-                    <p className="font-serif text-[2rem]">Thank you.</p>
-                    <p className="max-w-sm font-sans text-[15px] leading-7 text-[#1F2B2A]/80">
+                    <p className="font-serif text-3xl">Thank you.</p>
+                    <p className="max-w-sm font-sans text-base leading-7 text-[#1F2B2A]/80">
                       Your message has been received. We&apos;ll respond within
                       one business day with a direct answer.
                     </p>
@@ -183,7 +183,7 @@ export function ContactPage() {
                     <div className="flex flex-col gap-2.5">
                       <label
                         htmlFor="message"
-                        className="font-sans text-[11px] font-semibold uppercase tracking-[0.18em]"
+                        className="font-sans text-xs font-semibold uppercase tracking-[0.18em]"
                       >
                         How can we help? *
                       </label>
@@ -204,7 +204,7 @@ export function ContactPage() {
                           placeholder="Briefly describe your matter…"
                           className="w-full resize-none rounded-none border border-[#1F2B2A]/20 bg-[#1F2B2A]/[0.03] py-3.5 pb-9 pl-12 pr-4 font-sans text-sm text-[#1F2B2A] placeholder:text-[#1F2B2A]/50 transition-colors duration-200 focus:border-[#1F2B2A]/60 focus:outline-none"
                         />
-                        <span className="pointer-events-none absolute bottom-3 right-4 font-sans text-[11px] text-[#1F2B2A]/60">
+                        <span className="pointer-events-none absolute bottom-3 right-4 font-sans text-xs text-[#1F2B2A]/60">
                           {message.length} / {MAX_MESSAGE}
                         </span>
                       </div>
@@ -221,7 +221,7 @@ export function ContactPage() {
                       <button
                         type="submit"
                         disabled={formState === "submitting"}
-                        className="inline-flex shrink-0 cursor-pointer items-center justify-center gap-3 rounded-none bg-[#1F2B2A] px-9 py-4 font-sans text-[15px] font-medium text-white transition-colors duration-300 hover:bg-[#1F2B2A]/85 disabled:cursor-not-allowed disabled:opacity-50"
+                        className="inline-flex shrink-0 cursor-pointer items-center justify-center gap-3 rounded-none bg-[#1F2B2A] px-9 py-4 font-sans text-base font-medium text-white transition-colors duration-300 hover:bg-[#1F2B2A]/85 disabled:cursor-not-allowed disabled:opacity-50"
                       >
                         {formState === "submitting" ? (
                           "Sending…"
@@ -296,7 +296,7 @@ function Field({ label, id, icon: Icon, required, ...props }: FieldProps) {
     <div className="flex flex-col gap-2.5">
       <label
         htmlFor={id}
-        className="font-sans text-[11px] font-semibold uppercase tracking-[0.18em]"
+        className="font-sans text-xs font-semibold uppercase tracking-[0.18em]"
       >
         <EditableText id="components-contact-ContactPage-18" dynamic>{label}</EditableText>
         {required && " *"}

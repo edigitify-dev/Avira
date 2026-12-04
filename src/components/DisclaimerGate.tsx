@@ -37,7 +37,7 @@ export function DisclaimerGate() {
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
           transition={transitionPremiumFast}
-          className="fixed inset-0 z-[100] flex items-center justify-center bg-ink/70 px-6 py-10 backdrop-blur-sm"
+          className="site-typography fixed inset-0 z-[100] flex items-center justify-center bg-ink/70 px-6 py-10 backdrop-blur-sm"
         >
           <motion.div
             initial={{ opacity: 0, scale: 0.96 }}
@@ -82,7 +82,7 @@ export function DisclaimerGate() {
               </p>
             </div>
 
-            <div className="mt-8 flex gap-4">
+            <div className="mt-8 flex flex-col gap-4 sm:flex-row">
               <button
                 type="button"
                 onClick={handleAgree}

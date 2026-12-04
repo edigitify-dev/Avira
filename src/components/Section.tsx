@@ -43,7 +43,7 @@ export function Section({
   ...motionProps
 }: SectionProps) {
   const t = themes[theme];
-  const sectionClassName = `relative ${paddings[size]} ${t.base} ${className}`;
+  const sectionClassName = `site-typography relative ${paddings[size]} ${t.base} ${className}`;
   const content = (
     <>
       {topLine && (

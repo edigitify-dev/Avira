@@ -8,6 +8,7 @@ import { StaggerItem } from "@/components/motion/StaggerItem";
 import { BrandWatermark } from "@/components/BrandWatermark";
 import { InsightsGrid } from "@/components/insights/InsightsGrid";
 import { CopyInsightLink } from "@/components/insights/CopyInsightLink";
+import { ArticleSidebar } from "@/components/insights/ArticleSidebar";
 import { Footer } from "@/components/Footer";
 import {
   formatInsightDate,
@@ -65,7 +66,7 @@ export default async function InsightDetailPage({ params, searchParams }: Insigh
               </StaggerItem>
               <StaggerItem className="mt-14">
                 <p className="font-sans text-sm font-medium uppercase tracking-[0.2em] text-forest"><EditableText id="app-insights--slug--page-3" dynamic>{insight.category}</EditableText></p>
-                <h1 className="mt-5 max-w-5xl text-balance font-serif text-[2.65rem] leading-[1.08] tracking-tight text-ink sm:text-6xl lg:text-7xl"><EditableText id="app-insights--slug--page-4" dynamic>{insight.title}</EditableText></h1>
+                <h1 className="mt-5 max-w-5xl text-balance font-serif text-[3rem] leading-[1.08] tracking-tight text-ink sm:text-6xl lg:text-7xl"><EditableText id="app-insights--slug--page-4" dynamic>{insight.title}</EditableText></h1>
               </StaggerItem>
               <StaggerItem>
                 <p className="mt-7 max-w-2xl font-sans text-base leading-8 text-ink/75 sm:text-lg"><EditableText id="app-insights--slug--page-5" dynamic>{insight.summary}</EditableText></p>
@@ -76,14 +77,14 @@ export default async function InsightDetailPage({ params, searchParams }: Insigh
                   <span aria-hidden>·</span>
                   <span>{getReadingTime(insight)}<EditableText id="app-insights--slug--page-8">{" min read"}</EditableText></span>
                 </div>
-                {insight.sample !== false && <p className="mt-4 font-sans text-[11px] text-ink/60"><EditableText id="app-insights--slug--page-9">{"Sample article · Illustrative content"}</EditableText></p>}
+                {insight.sample !== false && <p className="mt-4 font-sans text-xs text-ink/60"><EditableText id="app-insights--slug--page-9">{"Sample article · Illustrative content"}</EditableText></p>}
               </StaggerItem>
             </div>
           </Section>
 
           <Section theme="white" stagger amount={0.02}>
             <div className="mx-auto grid max-w-[88rem] gap-14 lg:grid-cols-[240px_minmax(0,1fr)] lg:gap-20 xl:gap-28">
-              <aside className="self-start lg:sticky lg:top-28">
+              <ArticleSidebar>
                 <StaggerItem>
                   <nav aria-label="In this article">
                     <p className="font-sans text-xs font-medium uppercase tracking-[0.2em] text-forest"><EditableText id="app-insights--slug--page-10">{"In this article"}</EditableText></p>
@@ -100,12 +101,12 @@ export default async function InsightDetailPage({ params, searchParams }: Insigh
                   </nav>
                   <div className="mt-9"><CopyInsightLink /></div>
                 </StaggerItem>
-              </aside>
+              </ArticleSidebar>
 
               <div className="min-w-0 max-w-3xl">
                 <StaggerItem>
                   {insight.image && <div className="relative mb-10 aspect-[16/10] overflow-hidden bg-cream"><EditableImage contentId="article-cover" src={insight.image} alt={insight.imageAlt || insight.title} fill unoptimized sizes="(max-width: 1024px) 100vw, 65vw" className="object-cover" /></div>}
-                  <p className="font-serif text-2xl leading-relaxed text-ink sm:text-[1.75rem]"><EditableText id="app-insights--slug--page-13" dynamic>{insight.introduction}</EditableText></p>
+                  <p className="font-serif text-2xl leading-relaxed text-ink sm:text-[2rem]"><EditableText id="app-insights--slug--page-13" dynamic>{insight.introduction}</EditableText></p>
                   {insight.takeaways.length > 0 && <div className="my-12 bg-cream/60 p-7 sm:p-9">
                     <h2 className="font-sans text-xs font-semibold uppercase tracking-[0.2em] text-forest"><EditableText id="app-insights--slug--page-14">{"At a glance"}</EditableText></h2>
                     <ul className="mt-6 space-y-5">
@@ -126,7 +127,7 @@ export default async function InsightDetailPage({ params, searchParams }: Insigh
                     </StaggerItem>
                     {section.paragraphs.map((paragraph) => (
                       <StaggerItem key={paragraph}>
-                        <p className="mt-6 font-sans text-[15px] leading-8 text-ink/80 sm:text-base"><EditableText id="app-insights--slug--page-17" dynamic>{paragraph}</EditableText></p>
+                        <p className="mt-6 font-sans text-base leading-8 text-ink/80"><EditableText id="app-insights--slug--page-17" dynamic>{paragraph}</EditableText></p>
                       </StaggerItem>
                     ))}
                     {index === 0 && insight.quote && (

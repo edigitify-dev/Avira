@@ -32,29 +32,29 @@ export function NavBar() {
           document.querySelector<HTMLButtonElement>('[aria-controls="mobile-navigation"]')?.focus();
         }
       }}
-      className={`fixed inset-x-0 top-0 z-50 px-6 py-5 transition-colors duration-300 sm:px-16 sm:py-6 ${
+      className={`site-typography fixed inset-x-0 top-0 z-50 px-6 py-4 transition-colors duration-300 sm:px-16 sm:py-5 ${
         scrolled ? "bg-ink/90 backdrop-blur-sm" : "bg-ink"
       }`}
     >
-      <div className="flex h-16 items-center justify-between">
-        <EditableLink contentId="components-NavBar-1" scope="site" nextLink href="/" onClick={() => setMenuOpen(false)} className="flex h-16 shrink-0 items-center">
+      <div className="flex h-20 items-center justify-between gap-8">
+        <EditableLink contentId="components-NavBar-1" scope="site" nextLink href="/" onClick={() => setMenuOpen(false)} className="flex h-20 shrink-0 items-center">
           <EditableImage contentId="components-NavBar-2" scope="site"
             src="/logo.png"
             alt="Avira Law"
-            width={200}
-            height={100}
-            className="h-18 w-auto brightness-0 invert"
+            width={240}
+            height={120}
+            className="h-22 w-auto brightness-0 invert sm:h-24"
             priority
           />
         </EditableLink>
-        <nav aria-label="Main navigation" className="hidden md:block">
-          <ul className="flex gap-4 lg:gap-7 xl:gap-10">
+        <nav aria-label="Main navigation" className="hidden xl:block">
+          <ul className="flex gap-6 2xl:gap-10">
             {links.map((link) => (
               <li key={link.label}>
                 <EditableLink contentId="components-NavBar-3" scope="site" nextLink
                   href={link.href}
                   onClick={() => setMenuOpen(false)}
-                  className="whitespace-nowrap font-sans text-[10px] font-medium uppercase tracking-[0.15em] text-cream/80 transition-colors hover:text-cream lg:text-xs"
+                  className="whitespace-nowrap font-sans text-sm font-medium uppercase tracking-[0.15em] text-cream/80 transition-colors hover:text-cream"
                 >
                   <EditableText id="components-NavBar-4" dynamic scope="site">{link.label}</EditableText>
                 </EditableLink>
@@ -68,7 +68,7 @@ export function NavBar() {
           aria-controls="mobile-navigation"
           aria-label={menuOpen ? "Close navigation" : "Open navigation"}
           onClick={() => setMenuOpen((open) => !open)}
-          className="inline-flex h-11 w-11 cursor-pointer items-center justify-center text-cream outline-offset-4 focus-visible:outline-2 md:hidden"
+          className="inline-flex h-11 w-11 cursor-pointer items-center justify-center text-cream outline-offset-4 focus-visible:outline-2 xl:hidden"
         >
           {menuOpen ? <X aria-hidden className="h-6 w-6" strokeWidth={1.5} /> : <Menu aria-hidden className="h-6 w-6" strokeWidth={1.5} />}
         </button>
@@ -77,7 +77,7 @@ export function NavBar() {
         id="mobile-navigation"
         aria-label="Mobile navigation"
         hidden={!menuOpen}
-        className="absolute inset-x-0 top-full bg-ink px-6 pb-8 pt-4 text-cream md:hidden"
+        className="absolute inset-x-0 top-full bg-ink px-6 pb-8 pt-4 text-cream sm:px-16 xl:hidden"
       >
         <ul className="flex flex-col gap-1">
           {links.map((link) => (
@@ -85,7 +85,7 @@ export function NavBar() {
               <EditableLink contentId="components-NavBar-3" scope="site" nextLink
                 href={link.href}
                 onClick={() => setMenuOpen(false)}
-                className="block py-3 font-sans text-xs font-medium uppercase tracking-[0.15em] text-cream/80 outline-offset-4 hover:text-cream focus-visible:outline-2 focus-visible:outline-cream"
+                className="block py-3 font-sans text-sm font-medium uppercase tracking-[0.15em] text-cream/80 outline-offset-4 hover:text-cream focus-visible:outline-2 focus-visible:outline-cream"
               >
                 <EditableText id="components-NavBar-4" dynamic scope="site">{link.label}</EditableText>
               </EditableLink>

@@ -19,7 +19,7 @@ export function ServicesHero() {
             <p className="font-sans text-sm font-medium uppercase tracking-[0.2em] text-rust"><EditableText id="components-services-ServicesHero-1">{"What we do"}</EditableText></p>
             <span className="block h-px w-14 bg-rust/50" />
           </div>
-          <h1 className="mt-5 font-serif text-5xl leading-[1.05] text-ink sm:text-6xl lg:text-[4.25rem]"><EditableText id="components-services-ServicesHero-2">{"Our Expertise"}</EditableText></h1>
+          <h1 className="mt-5 font-serif text-5xl leading-[1.05] text-ink sm:text-6xl lg:text-[4.75rem]"><EditableText id="components-services-ServicesHero-2">{"Our Expertise"}</EditableText></h1>
         </StaggerItem>
 
         <StaggerItem className="lg:col-span-5">

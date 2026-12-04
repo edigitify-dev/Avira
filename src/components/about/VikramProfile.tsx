@@ -48,7 +48,7 @@ export function VikramProfile() {
         <h2 className="mt-4 font-serif text-4xl leading-tight sm:text-5xl"><EditableText id="components-about-VikramProfile-3">{"Vikram Shah"}</EditableText></h2>
         <p className="mt-3 font-sans text-xs font-medium uppercase tracking-[0.15em] text-cream/50"><EditableText id="components-about-VikramProfile-4">{"Founding Partner"}</EditableText></p>
 
-        <p className="mt-10 font-serif text-2xl leading-[1.4] text-cream sm:text-[1.75rem]">
+        <p className="mt-10 font-serif text-2xl leading-[1.4] text-cream sm:text-[2rem]">
           <EditableText id="components-about-VikramProfile-5" dynamic>{VIKRAM_BIO}</EditableText>
         </p>
 

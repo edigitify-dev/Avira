@@ -20,12 +20,12 @@ export function InsightsGrid({ items }: { items: Insight[] }) {
               href={`/insights/${item.slug}`}
               className="group flex h-full flex-col bg-paper p-7 outline-offset-4 transition-colors hover:bg-forest hover:text-cream focus-visible:outline-2 focus-visible:outline-forest motion-reduce:transition-none sm:p-9"
             >
-              <p className="font-sans text-[10px] font-semibold uppercase tracking-[0.16em] text-forest group-hover:text-cream/80 sm:text-xs">
+              <p className="font-sans text-xs font-semibold uppercase tracking-[0.16em] text-forest group-hover:text-cream/80">
                 <EditableText id="components-insights-InsightsGrid-3" dynamic>{item.category}</EditableText>
               </p>
-              <h3 className="mt-7 font-serif text-[1.7rem] leading-[1.2] tracking-tight sm:text-3xl"><EditableText id="components-insights-InsightsGrid-4" dynamic>{item.title}</EditableText></h3>
+              <h3 className="mt-7 font-serif text-[2rem] leading-[1.2] tracking-tight sm:text-3xl"><EditableText id="components-insights-InsightsGrid-4" dynamic>{item.title}</EditableText></h3>
               <p className="mb-10 mt-5 font-sans text-sm leading-7 text-ink/70 group-hover:text-cream/80"><EditableText id="components-insights-InsightsGrid-5" dynamic>{item.summary}</EditableText></p>
-              <div className="mt-auto flex flex-wrap items-center justify-between gap-4 font-sans text-[11px] text-ink/65 group-hover:text-cream/75">
+              <div className="mt-auto flex flex-wrap items-center justify-between gap-4 font-sans text-xs text-ink/65 group-hover:text-cream/75">
                 <time dateTime={item.date}><EditableText id="components-insights-InsightsGrid-6" dynamic>{formatInsightDate(item.date)}</EditableText></time>
                 <span>{getReadingTime(item)}<EditableText id="components-insights-InsightsGrid-7">{" min read"}</EditableText></span>
               </div>

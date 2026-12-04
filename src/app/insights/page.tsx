@@ -42,7 +42,7 @@ export default async function InsightsPage() {
             <div className="mx-auto grid max-w-[88rem] gap-10 lg:grid-cols-2 lg:items-center lg:gap-16">
               <StaggerItem className="relative aspect-[4/3] overflow-hidden bg-ink">
                 <EditableImage contentId="app-insights-page-6" src={featured.image || "/hero.jpg"} alt={featured.imageAlt || "A wooden judge’s gavel in warm light"} unoptimized={Boolean(featured.image)} fill sizes="(max-width: 1024px) 100vw, 50vw" className="object-cover" />
-                <span className="absolute bottom-5 left-5 bg-cream px-4 py-2 font-sans text-[10px] font-semibold uppercase tracking-[0.18em] text-ink"><EditableText id="app-insights-page-7">{"In focus"}</EditableText></span>
+                <span className="absolute bottom-5 left-5 bg-cream px-4 py-2 font-sans text-xs font-semibold uppercase tracking-[0.18em] text-ink"><EditableText id="app-insights-page-7">{"In focus"}</EditableText></span>
               </StaggerItem>
               <StaggerItem>
                 <p className="font-sans text-xs font-medium uppercase tracking-[0.2em] text-forest"><EditableText id="app-insights-page-8">{"Featured insight / "}</EditableText><EditableText id="app-insights-page-9" dynamic>{featured.category}</EditableText></p>
