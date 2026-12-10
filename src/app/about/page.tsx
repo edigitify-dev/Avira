@@ -2,9 +2,7 @@ import type { Metadata } from "next";
 import { AboutHero } from "@/components/about/AboutHero";
 import { OurApproach } from "@/components/about/OurApproach";
 import { VisionMissionSection } from "@/components/about/VisionMissionSection";
-import { OurStorySection } from "@/components/about/OurStorySection";
 import { ValuesSection } from "@/components/about/ValuesSection";
-import { JourneySection } from "@/components/about/JourneySection";
 import { VikramProfile } from "@/components/about/VikramProfile";
 import { TeamSection } from "@/components/TeamSection";
 import { Footer } from "@/components/Footer";
@@ -21,9 +19,7 @@ export default function AboutPage() {
       <AboutHero />
       <OurApproach />
       <VisionMissionSection />
-      <OurStorySection />
       <ValuesSection />
-      <JourneySection />
       <VikramProfile />
       <TeamSection />
       <Footer />

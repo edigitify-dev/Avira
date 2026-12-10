@@ -23,10 +23,10 @@ export function ServicesExplorer() {
             href={FIRM_PROFILE_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-9 inline-flex max-w-xs items-center gap-5 bg-cream px-6 py-4 font-sans text-base font-medium text-ink outline-offset-4 transition-colors hover:bg-paper focus-visible:outline-2 focus-visible:outline-cream motion-reduce:transition-none"
+            className="mt-9 inline-flex w-max shrink-0 items-center gap-3 whitespace-nowrap bg-cream px-4 py-4 font-sans text-sm font-medium text-ink outline-offset-4 transition-colors hover:bg-paper focus-visible:outline-2 focus-visible:outline-cream motion-reduce:transition-none"
           >
             <span><EditableText id="components-services-ServicesExplorer-4">{"View the full firm profile"}</EditableText></span>
-            <span className="border-l border-ink/20 pl-4">
+            <span className="shrink-0 border-l border-ink/20 pl-3">
               <ArrowUpRight aria-hidden className="h-5 w-5" strokeWidth={1.5} />
             </span>
           </EditableLink>

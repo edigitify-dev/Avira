@@ -23,7 +23,7 @@ export function ServicesHero() {
         </StaggerItem>
 
         <StaggerItem className="lg:col-span-5">
-          <p className="max-w-md border-l-2 border-rust pl-6 font-sans text-base leading-7 text-ink/65"><EditableText id="components-services-ServicesHero-3">{"Corporate, contentious and regulatory work for Indian and international clients, handled with the same clarity from first call to final outcome."}</EditableText></p>
+          <p className="max-w-md border-l-2 border-rust pl-6 font-sans text-base leading-7 text-ink/65"><EditableText id="components-services-ServicesHero-3">{"Our practice spans a range of legal disciplines, with expertise across contentious, transactional and advisory matters."}</EditableText></p>
         </StaggerItem>
       </div>
     </Section>
