@@ -18,8 +18,8 @@ export function ExpertiseList() {
     <Section theme="dark" stagger staggerChildren={0.12} className="isolate flex flex-col gap-14 overflow-hidden">
       <BrandWatermark tone="sand" />
       <StaggerItem className="max-w-2xl">
-        <p className="font-sans text-sm font-medium uppercase tracking-[0.2em] text-cream/70"><EditableText id="components-home-ExpertiseList-1">{"Practice areas"}</EditableText></p>
-        <h2 className="mt-4 font-serif text-4xl leading-tight sm:text-5xl"><EditableText id="components-home-ExpertiseList-2">{"Our Expertise"}</EditableText></h2>
+        <p className="font-sans text-sm font-medium uppercase tracking-[0.2em] text-cream/70"><EditableText id="components-home-ExpertiseList-1">{"Our Expertise"}</EditableText></p>
+        <h2 className="mt-4 font-serif text-4xl leading-tight sm:text-5xl"><EditableText id="components-home-ExpertiseList-2">{"What we do"}</EditableText></h2>
       </StaggerItem>
 
       <StaggerItem>

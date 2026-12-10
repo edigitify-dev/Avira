@@ -32,7 +32,7 @@ export function VikramProfile() {
     >
       <StaggerItem variant="scaleIn" className="md:col-span-5 lg:col-span-5 lg:self-stretch">
         <div className="lg:sticky lg:top-[7.5rem] lg:h-[calc(100svh-7.5rem)]">
-          <div className="flex h-full items-center">
+          <div className="flex h-full flex-col items-center justify-center gap-5">
             <div className="mx-auto w-full max-w-md border border-cream/15 p-2">
               <div className="relative aspect-4/5 overflow-hidden">
                 <EditableImage contentId="components-about-VikramProfile-1"
@@ -44,36 +44,36 @@ export function VikramProfile() {
                 />
               </div>
             </div>
+            <div className="flex flex-wrap justify-center gap-3">
+              <EditableLink contentId="components-about-VikramProfile-10"
+                href={`mailto:${VIKRAM_EMAIL}`}
+                className="inline-flex min-h-11 items-center justify-center gap-2 border border-cream/25 px-4 font-sans text-sm text-cream/80 transition-colors hover:border-cream/60 hover:text-cream focus-visible:outline-2 focus-visible:outline-cream motion-reduce:transition-none"
+              >
+                <Mail aria-hidden className="h-4 w-4" strokeWidth={1.5} /><EditableText id="components-about-VikramProfile-11">{"Email Vikram"}</EditableText>
+              </EditableLink>
+              <EditableLink contentId="components-about-VikramProfile-12"
+                href={VIKRAM_LINKEDIN}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-11 items-center justify-center gap-2 border border-cream/25 px-4 font-sans text-sm text-cream/80 transition-colors hover:border-cream/60 hover:text-cream focus-visible:outline-2 focus-visible:outline-cream motion-reduce:transition-none"
+              ><EditableText id="components-about-VikramProfile-13">{"LinkedIn"}</EditableText><ArrowUpRight aria-hidden className="h-4 w-4" strokeWidth={1.5} />
+              </EditableLink>
+            </div>
           </div>
         </div>
       </StaggerItem>
 
       <StaggerItem className="min-w-0 md:col-span-7 lg:col-span-7">
         <div className="max-w-3xl">
-          <p
-            className="font-sans text-sm font-medium uppercase tracking-[0.2em] text-cream/70"
-          ><EditableText id="components-about-VikramProfile-2">{"Leadership"}</EditableText></p>
+          <p className="font-sans text-lg font-medium uppercase tracking-[0.2em] text-cream/80 sm:text-xl">
+            <EditableText id="components-about-VikramProfile-team-eyebrow">{"Our Team"}</EditableText>
+          </p>
           <h2 className="mt-4 font-serif text-4xl leading-tight sm:text-5xl"><EditableText id="components-about-VikramProfile-3">{"Vikram Shah"}</EditableText></h2>
           <p className="mt-3 font-sans text-sm text-cream/70"><EditableText id="components-about-VikramProfile-4">{"Founding Partner"}</EditableText></p>
 
           <p className="mt-8 font-sans text-base leading-8 text-cream/80">
             <EditableText id="components-about-VikramProfile-intro" dynamic>{VIKRAM_INTRO}</EditableText>
           </p>
-
-          <div className="mt-6 flex flex-wrap items-center gap-x-8 gap-y-2">
-            <EditableLink contentId="components-about-VikramProfile-10"
-              href={`mailto:${VIKRAM_EMAIL}`}
-              className="inline-flex min-h-11 items-center gap-2 font-sans text-sm text-cream/80 underline-offset-4 outline-offset-4 hover:text-cream hover:underline focus-visible:outline-2 focus-visible:outline-cream"
-            >
-              <Mail aria-hidden className="h-4 w-4" strokeWidth={1.5} /><EditableText id="components-about-VikramProfile-11">{"Email Vikram"}</EditableText></EditableLink>
-            <EditableLink contentId="components-about-VikramProfile-12"
-              href={VIKRAM_LINKEDIN}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex min-h-11 items-center gap-2 font-sans text-sm text-cream/80 underline-offset-4 outline-offset-4 hover:text-cream hover:underline focus-visible:outline-2 focus-visible:outline-cream"
-            ><EditableText id="components-about-VikramProfile-13">{"LinkedIn"}</EditableText><ArrowUpRight aria-hidden className="h-4 w-4" strokeWidth={1.5} />
-            </EditableLink>
-          </div>
 
           <div className="mt-10 flex flex-col gap-6 pb-2">
             {biography.map((paragraph) => (

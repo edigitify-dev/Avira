@@ -30,8 +30,8 @@ export default async function InsightsPage() {
                 <h1 className="-ml-1 mt-5 w-fit self-start text-left font-serif text-6xl leading-[1.02] tracking-tight text-ink sm:text-8xl"><EditableText id="app-insights-page-2">{"Insights"}</EditableText></h1>
               </StaggerItem>
               <StaggerItem>
-                <p className="max-w-md font-sans text-base leading-8 text-ink/75"><EditableText id="app-insights-page-4">{"A closer look at competition, commerce and the questions shaping the law. Considered thinking. A clearer view."}</EditableText></p>
-                <p className="mt-5 font-sans text-xs text-ink/60"><EditableText id="app-insights-page-5">{"Insights · The Avira journal"}</EditableText></p>
+                <p className="max-w-md font-sans text-base leading-8 text-ink/75"><EditableText id="app-insights-page-4">{"A closer look at the decisions, developments and questions shaping the law."}</EditableText></p>
+                {/* <p className="mt-5 font-sans text-xs text-ink/60"><EditableText id="app-insights-page-5">{"Insights · The Avira journal"}</EditableText></p> */}
               </StaggerItem>
             </div>
           </div>

@@ -66,7 +66,7 @@ export default async function InsightDetailPage({ params, searchParams }: Insigh
               </StaggerItem>
               <StaggerItem className="mt-14">
                 <p className="font-sans text-sm font-medium uppercase tracking-[0.2em] text-forest"><EditableText id="app-insights--slug--page-3" dynamic>{insight.category}</EditableText></p>
-                <h1 className="mt-5 max-w-5xl text-balance font-serif text-[3rem] leading-[1.08] tracking-tight text-ink sm:text-6xl lg:text-7xl"><EditableText id="app-insights--slug--page-4" dynamic>{insight.title}</EditableText></h1>
+                <h1 className="mt-5 max-w-5xl text-balance font-serif text-[calc(3rem_-_2px)] leading-[1.08] tracking-tight text-ink sm:text-6xl lg:text-7xl"><EditableText id="app-insights--slug--page-4" dynamic>{insight.title}</EditableText></h1>
               </StaggerItem>
               <StaggerItem>
                 <p className="mt-7 max-w-2xl font-sans text-base leading-8 text-ink/75 sm:text-lg"><EditableText id="app-insights--slug--page-5" dynamic>{insight.summary}</EditableText></p>
@@ -106,7 +106,7 @@ export default async function InsightDetailPage({ params, searchParams }: Insigh
               <div className="min-w-0 max-w-3xl">
                 <StaggerItem>
                   {insight.image && <div className="relative mb-10 aspect-[16/10] overflow-hidden bg-cream"><EditableImage contentId="article-cover" src={insight.image} alt={insight.imageAlt || insight.title} fill unoptimized sizes="(max-width: 1024px) 100vw, 65vw" className="object-cover" /></div>}
-                  <p className="font-serif text-2xl leading-relaxed text-ink sm:text-[2rem]"><EditableText id="app-insights--slug--page-13" dynamic>{insight.introduction}</EditableText></p>
+                  <p className="font-serif text-2xl leading-relaxed text-ink sm:text-[calc(2rem_-_2px)]"><EditableText id="app-insights--slug--page-13" dynamic>{insight.introduction}</EditableText></p>
                   {insight.takeaways.length > 0 && <div className="my-12 bg-cream/60 p-7 sm:p-9">
                     <h2 className="font-sans text-xs font-semibold uppercase tracking-[0.2em] text-forest"><EditableText id="app-insights--slug--page-14">{"At a glance"}</EditableText></h2>
                     <ul className="mt-6 space-y-5">

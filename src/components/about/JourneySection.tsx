@@ -92,7 +92,7 @@ export function JourneySection() {
               transition={transitionPremium}
               className="absolute inset-0 grid gap-6 pt-10 sm:grid-cols-[auto_1fr] sm:items-center sm:gap-14"
             >
-              <p className="font-serif text-[5.5rem] leading-none text-ink sm:text-[7rem]">
+              <p className="font-serif text-[calc(5.5rem_-_2px)] leading-none text-ink sm:text-[calc(7rem_-_2px)]">
                 {current.year}
               </p>
               <div className="max-w-lg border-t border-ink/10 pt-6 sm:border-t-0 sm:border-l sm:border-ink/10 sm:pl-14 sm:pt-0">

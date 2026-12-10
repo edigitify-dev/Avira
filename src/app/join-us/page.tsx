@@ -53,7 +53,7 @@ export default function JoinUsPage() {
             </StaggerItem>
             <div>
               <StaggerItem>
-                <p className="max-w-xl font-sans text-base leading-8 text-ink/75"><EditableText id="app-join-us-page-12">{"We welcome applications from lawyers at all levels of experience. If you would like to be considered, please write to"}</EditableText><EditableText id="app-join-us-page-13" dynamic>{" "}</EditableText>
+                <p className="max-w-xl font-sans text-base leading-8 text-ink/75"><EditableText id="app-join-us-page-12">{"We welcome applications from lawyers at different levels of experience. If you would like to be considered, please write to"}</EditableText><EditableText id="app-join-us-page-13" dynamic>{" "}</EditableText>
                   <EditableLink contentId="app-join-us-page-14" href={`mailto:${careersEmail}`} className="font-medium text-forest underline decoration-forest/40 underline-offset-4 outline-offset-4 hover:decoration-forest focus-visible:outline-2 focus-visible:outline-forest">
                     <EditableText id="app-join-us-page-15" dynamic>{careersEmail}</EditableText>
                   </EditableLink><EditableText id="app-join-us-page-16" dynamic>{" "}</EditableText><EditableText id="app-join-us-page-17">{"with your CV. A short note about the work that interests you is welcome."}</EditableText></p>

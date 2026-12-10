@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { AboutHero } from "@/components/about/AboutHero";
 import { OurApproach } from "@/components/about/OurApproach";
-import { VisionMissionSection } from "@/components/about/VisionMissionSection";
 import { ValuesSection } from "@/components/about/ValuesSection";
 import { VikramProfile } from "@/components/about/VikramProfile";
 import { TeamSection } from "@/components/TeamSection";
@@ -18,9 +17,8 @@ export default function AboutPage() {
     <div className="flex flex-1 flex-col overflow-x-clip">
       <AboutHero />
       <OurApproach />
-      <VisionMissionSection />
-      <ValuesSection />
       <VikramProfile />
+      <ValuesSection />
       <TeamSection />
       <Footer />
     </div>

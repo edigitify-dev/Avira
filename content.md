@@ -103,7 +103,7 @@ Avira offers the opportunity to do engaging work in a firm that combines high st
 
 **Join Avira**
 
-We welcome applications from lawyers at all levels of experience. If you would like to be considered, please write to **careers@aviralaw.com** with your CV. A short note about the work that interests you is welcome.
+We welcome applications from lawyers at different levels of experience. If you would like to be considered, please write to **careers@aviralaw.com** with your CV. A short note about the work that interests you is welcome.
 
 **Internships**
 

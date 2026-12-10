@@ -16,10 +16,10 @@ export function ServicesHero() {
       <div className="mx-auto grid w-full max-w-[88rem] items-center gap-10 lg:grid-cols-12 lg:gap-16">
         <StaggerItem className="lg:col-span-7">
           <div className="flex items-center gap-5">
-            <p className="font-sans text-sm font-medium uppercase tracking-[0.2em] text-rust"><EditableText id="components-services-ServicesHero-1">{"What we do"}</EditableText></p>
+            <p className="font-sans text-sm font-medium uppercase tracking-[0.2em] text-rust"><EditableText id="components-services-ServicesHero-eyebrow">{"Our Expertise"}</EditableText></p>
             <span className="block h-px w-14 bg-rust/50" />
           </div>
-          <h1 className="mt-5 font-serif text-5xl leading-[1.05] text-ink sm:text-6xl lg:text-[calc(4.25rem_-_2px)]"><EditableText id="components-services-ServicesHero-2">{"Our Expertise"}</EditableText></h1>
+          <h1 className="mt-5 font-serif text-5xl leading-[1.05] text-ink sm:text-6xl lg:text-[calc(4.25rem_-_2px)]"><EditableText id="components-services-ServicesHero-heading">{"What we do"}</EditableText></h1>
         </StaggerItem>
 
         <StaggerItem className="lg:col-span-5">

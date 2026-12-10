@@ -72,7 +72,7 @@ export function VisionMissionSection() {
                 <motion.p
                   animate={{ opacity: isOther ? 0.4 : 1 }}
                   transition={transitionPremium}
-                  className="font-serif text-xl leading-[1.4] text-cream sm:text-2xl lg:text-[2rem]"
+                  className="font-serif text-xl leading-[1.4] text-cream sm:text-2xl lg:text-[calc(2rem_-_2px)]"
                 >
                   <EditableText id="vision-statement" dynamic>{pillar.statement}</EditableText>
                 </motion.p>

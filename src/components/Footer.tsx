@@ -13,7 +13,7 @@ const quickLinks = [
   { label: "About Us", href: "/about" },
   { label: "Our Expertise", href: "/services" },
   { label: "Join Us", href: "/join-us" },
-  { label: "Reach Out", href: "/contact" },
+  { label: "Contact Us", href: "/contact" },
 ];
 
 export function Footer() {
@@ -41,9 +41,11 @@ export function Footer() {
             height={120}
             className="h-16 w-auto brightness-0 invert sm:h-20"
           />
-          <p className="mt-4 max-w-xs font-sans text-sm leading-6 text-cream/60"><EditableText id="components-Footer-2" scope="site">{"Strategic legal counsel for modern businesses — clear, responsive, and always in your corner."}</EditableText></p>
+          <p className="mt-4 max-w-xs font-sans text-sm leading-6 text-cream/60"><EditableText id="components-Footer-2" scope="site">{"A considered approach to law, in principle and in practice."}</EditableText></p>
           <EditableLink contentId="components-Footer-3" scope="site"
-            href="#"
+            href="https://www.linkedin.com/company/aviralaw/"
+            target="_blank"
+            rel="noopener noreferrer"
             className="mt-5 inline-flex min-h-11 items-center gap-3 font-sans text-sm font-medium tracking-wide text-cream/75 outline-offset-4 transition-colors hover:text-cream focus-visible:outline-2 focus-visible:outline-cream motion-reduce:transition-none"
           ><EditableText id="components-Footer-4" scope="site">{"LinkedIn"}</EditableText><ArrowUpRight aria-hidden className="h-4 w-4" strokeWidth={1.5} />
           </EditableLink>
