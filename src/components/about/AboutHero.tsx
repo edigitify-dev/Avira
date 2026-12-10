@@ -10,7 +10,7 @@ export function AboutHero() {
       size="spacious"
       stagger
       staggerChildren={0.15}
-      className="isolate grid items-center gap-16 overflow-hidden lg:min-h-[46rem] lg:grid-cols-12 lg:gap-8 lg:py-24!"
+      className="isolate grid items-center gap-16 overflow-hidden lg:min-h-[46rem] lg:grid-cols-12 lg:gap-8"
     >
       <StaggerItem className="lg:col-span-5">
         <p className="font-sans text-sm font-medium uppercase tracking-[0.2em] text-rust"><EditableText id="components-about-AboutHero-1">{"About Us"}</EditableText></p>
