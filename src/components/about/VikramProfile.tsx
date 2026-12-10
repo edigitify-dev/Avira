@@ -1,5 +1,5 @@
 import { EditableImage, EditableText, EditableLink } from "@/components/cms/Editable";
-import { ArrowUpRight, Mail, Minus, Plus } from "lucide-react";
+import { ArrowUpRight, Mail } from "lucide-react";
 import { Section } from "@/components/Section";
 import { StaggerItem } from "@/components/motion/StaggerItem";
 
@@ -12,7 +12,7 @@ export const VIKRAM_BIO =
   "Vikram Shah is the Founding Partner of Avira Law and has over 11 years of experience across contentious, transactional and advisory work. He advises and represents Indian and global clients on corporate, commercial and regulatory matters. His work spans several industries, including power and renewable energy, oil and gas, infrastructure and construction, telecommunications, commodities trading, healthcare, education and technology.";
 
 const biography = [
-  VIKRAM_BIO,
+  "His work spans several industries, including power and renewable energy, oil and gas, infrastructure and construction, telecommunications, commodities trading, healthcare, education and technology.",
   "Vikram has acted as counsel in domestic and international commercial arbitrations, including institutional arbitrations under the ICC, LCIA and SIAC Rules and ad hoc arbitrations, with seats in London, Singapore, Paris, Geneva, Dubai and India. He has represented clients in disputes arising from engineering, procurement and construction contracts, supply agreements, share purchase and shareholders’ agreements, joint ventures, project management agreements and other commercial arrangements. He has also represented investors in arbitration proceedings under bilateral investment treaties.",
   "Vikram regularly appears before the Supreme Court of India and various High Courts in commercial disputes and arbitration-related proceedings, including challenges to arbitral awards, enforcement and execution of domestic awards, and recognition and enforcement of foreign awards.",
   "His white-collar and regulatory practice encompasses matters involving money laundering, foreign exchange violations, bribery, corruption and other economic offences. He represents companies, directors and promoters in investigations by the Enforcement Directorate and the Economic Offences Wing, and in proceedings before adjudicating authorities, appellate tribunals and courts. He also conducts internal and forensic investigations for multinational companies involving allegations of corporate fraud, misappropriation of funds and compliance failures.",
@@ -28,22 +28,28 @@ export function VikramProfile() {
       amount={0.1}
       staggerChildren={0.15}
       id="vikram"
-      className="scroll-mt-24 grid items-start gap-10 md:grid-cols-12 md:gap-12 lg:gap-20"
+      className="scroll-mt-24 grid items-start gap-12 md:grid-cols-12 md:gap-12 lg:gap-20"
     >
-      <StaggerItem variant="scaleIn" className="md:col-span-5 lg:col-span-4">
-        <div className="relative aspect-4/5 w-full max-w-72 overflow-hidden md:max-w-sm">
-          <EditableImage contentId="components-about-VikramProfile-1"
-            src={VIKRAM_PHOTO}
-            alt="Vikram Shah, Founding Partner"
-            fill
-            sizes="(min-width: 1536px) 384px, (min-width: 768px) 30vw, 288px"
-            className="object-cover grayscale"
-          />
+      <StaggerItem variant="scaleIn" className="md:col-span-5 lg:col-span-5 lg:self-stretch">
+        <div className="lg:sticky lg:top-[7.5rem] lg:h-[calc(100svh-7.5rem)]">
+          <div className="flex h-full items-center">
+            <div className="mx-auto w-full max-w-md border border-cream/15 p-2">
+              <div className="relative aspect-4/5 overflow-hidden">
+                <EditableImage contentId="components-about-VikramProfile-1"
+                  src={VIKRAM_PHOTO}
+                  alt="Vikram Shah, Founding Partner"
+                  fill
+                  sizes="(min-width: 1536px) 448px, (min-width: 768px) 38vw, 100vw"
+                  className="object-cover grayscale"
+                />
+              </div>
+            </div>
+          </div>
         </div>
       </StaggerItem>
 
-      <StaggerItem className="min-w-0 md:col-span-7 lg:col-span-8">
-        <div className="max-w-2xl">
+      <StaggerItem className="min-w-0 md:col-span-7 lg:col-span-7">
+        <div className="max-w-3xl">
           <p
             className="font-sans text-sm font-medium uppercase tracking-[0.2em] text-cream/70"
           ><EditableText id="components-about-VikramProfile-2">{"Leadership"}</EditableText></p>
@@ -69,21 +75,13 @@ export function VikramProfile() {
             </EditableLink>
           </div>
 
-          <details className="group mt-6">
-            <summary className="flex min-h-11 w-fit cursor-pointer list-none items-center gap-3 font-sans text-sm font-medium text-cream underline-offset-4 outline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-cream [&::-webkit-details-marker]:hidden">
-              <Plus aria-hidden className="h-4 w-4 shrink-0 group-open:hidden" strokeWidth={1.5} />
-              <Minus aria-hidden className="hidden h-4 w-4 shrink-0 group-open:block" strokeWidth={1.5} />
-              <span className="group-open:hidden"><EditableText id="components-about-VikramProfile-read-bio">{"Read full biography"}</EditableText></span>
-              <span className="hidden group-open:inline"><EditableText id="components-about-VikramProfile-close-bio">{"Close biography"}</EditableText></span>
-            </summary>
-            <div className="mt-6 flex flex-col gap-6">
-              {biography.map((paragraph) => (
-                <p key={paragraph} className="font-sans text-base leading-8 text-cream/80">
-                  <EditableText id="components-about-VikramProfile-5" dynamic>{paragraph}</EditableText>
-                </p>
-              ))}
-            </div>
-          </details>
+          <div className="mt-10 flex flex-col gap-6 pb-2">
+            {biography.map((paragraph) => (
+              <p key={paragraph} className="font-sans text-base leading-8 text-cream/80">
+                <EditableText id="components-about-VikramProfile-5" dynamic>{paragraph}</EditableText>
+              </p>
+            ))}
+          </div>
         </div>
       </StaggerItem>
     </Section>
