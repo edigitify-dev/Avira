@@ -39,7 +39,7 @@ export function Footer() {
             alt="Avira Law"
             width={240}
             height={120}
-            className="h-20 w-auto brightness-0 invert sm:h-24"
+            className="h-16 w-auto brightness-0 invert sm:h-20"
           />
           <p className="mt-4 max-w-xs font-sans text-sm leading-6 text-cream/60"><EditableText id="components-Footer-2" scope="site">{"Strategic legal counsel for modern businesses — clear, responsive, and always in your corner."}</EditableText></p>
           <EditableLink contentId="components-Footer-3" scope="site"

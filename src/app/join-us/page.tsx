@@ -33,13 +33,13 @@ export default function JoinUsPage() {
             </StaggerItem>
             <div className="lg:py-2">
               <StaggerItem>
-                <p className="max-w-xl font-serif text-2xl leading-relaxed text-ink sm:text-3xl"><EditableText id="app-join-us-page-7">{"Avira is a firm where the quality of the work and the culture around it matter equally."}</EditableText></p>
+                <p className="max-w-xl font-serif text-2xl leading-relaxed text-ink sm:text-3xl"><EditableText id="app-join-us-page-7">{"At Avira, the quality of our work and the culture in which we practise law matter equally."}</EditableText></p>
               </StaggerItem>
               <StaggerItem>
-                <p className="mt-7 max-w-xl font-sans text-sm leading-8 text-ink/75 sm:text-base"><EditableText id="app-join-us-page-8">{"Lawyers are expected to look beyond the immediate task, understand how a matter is developing and contribute to the thinking that shapes it. Avira values curiosity, candour and independent judgment, with responsibility growing alongside experience."}</EditableText></p>
+                <p className="mt-7 max-w-xl font-sans text-sm leading-8 text-ink/75 sm:text-base"><EditableText id="app-join-us-page-8">{"We value depth of expertise, independence of thought and the willingness to bring a considered point of view to the work. We place importance on deepening our understanding of our practice areas and engaging with developments in the law that inform and shape our work."}</EditableText></p>
               </StaggerItem>
               <StaggerItem>
-                <p className="mt-5 max-w-xl font-sans text-sm leading-8 text-ink/75 sm:text-base"><EditableText id="app-join-us-page-9">{"The emphasis is on doing demanding, interesting work in an environment where people are encouraged to think, contribute and develop their own point of view."}</EditableText></p>
+                <p className="mt-5 max-w-xl font-sans text-sm leading-8 text-ink/75 sm:text-base"><EditableText id="app-join-us-page-9">{"Our professional relationships are grounded in mutual respect and trust. We regard collegiality, generosity in sharing knowledge and experience, and recognition of individual contributions as integral to the professional culture at Avira."}</EditableText></p>
               </StaggerItem>
             </div>
           </div>

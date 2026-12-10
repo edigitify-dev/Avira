@@ -25,9 +25,9 @@ export default async function InsightsPage() {
           <BrandWatermark tone="deep-teal" />
           <div className="mx-auto w-full max-w-[88rem]">
             <div className="grid gap-7 lg:grid-cols-[1.3fr_1fr] lg:items-end lg:gap-20">
-              <StaggerItem>
-                <p className="font-sans text-sm font-medium uppercase tracking-[0.2em] text-forest"><EditableText id="app-insights-page-1">{"The Avira perspective"}</EditableText></p>
-                <h1 className="mt-5 font-serif text-6xl leading-[1.02] tracking-tight text-ink sm:text-8xl"><EditableText id="app-insights-page-2">{"Ideas with"}</EditableText><br /><span className="italic text-forest"><EditableText id="app-insights-page-3">{"perspective."}</EditableText></span></h1>
+              <StaggerItem className="flex flex-col items-start text-left">
+                <p className="w-fit text-left font-sans text-sm font-medium uppercase tracking-[0.2em] text-forest"><EditableText id="app-insights-page-1">{"Letters on Law"}</EditableText></p>
+                <h1 className="-ml-1 mt-5 w-fit self-start text-left font-serif text-6xl leading-[1.02] tracking-tight text-ink sm:text-8xl"><EditableText id="app-insights-page-2">{"Insights"}</EditableText></h1>
               </StaggerItem>
               <StaggerItem>
                 <p className="max-w-md font-sans text-base leading-8 text-ink/75"><EditableText id="app-insights-page-4">{"A closer look at competition, commerce and the questions shaping the law. Considered thinking. A clearer view."}</EditableText></p>

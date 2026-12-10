@@ -43,7 +43,7 @@ export function NavBar() {
             alt="Avira Law"
             width={240}
             height={120}
-            className="h-22 w-auto brightness-0 invert sm:h-24"
+            className="h-18 w-auto brightness-0 invert sm:h-20"
             priority
           />
         </EditableLink>

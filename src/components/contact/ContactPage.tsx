@@ -66,7 +66,7 @@ export function ContactPage() {
           className="flex flex-col gap-10"
         >
           <StaggerItem className="flex flex-col gap-6">
-            <h1 className="font-serif text-[3rem] leading-[1.08] text-ink sm:text-[3.75rem] lg:text-6xl"><EditableText id="components-contact-ContactPage-1">{"Contact Us"}</EditableText></h1>
+            <h1 className="font-serif text-[calc(2.75rem_-_2px)] leading-[1.08] text-ink sm:text-[calc(3.25rem_-_2px)] lg:text-6xl"><EditableText id="components-contact-ContactPage-1">{"Contact Us"}</EditableText></h1>
             <p className="max-w-md font-sans text-base leading-7 text-ink/80"><EditableText id="components-contact-ContactPage-2">{"For new matters and general enquiries, please get in touch:"}</EditableText></p>
           </StaggerItem>
 
