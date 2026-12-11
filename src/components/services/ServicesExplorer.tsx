@@ -16,7 +16,7 @@ export function ServicesExplorer() {
       {/* Left — sticky label and firm profile */}
       <div className="lg:col-span-4">
         <div className="flex min-h-72 flex-col items-center justify-center px-2 py-10 text-center sm:min-h-80 lg:sticky lg:top-[calc(50vh-10rem)]">
-          <p className="font-serif text-4xl leading-[1.1] tracking-tight text-cream sm:text-5xl"><EditableText id="components-services-ServicesExplorer-1">{"Practice "}</EditableText><span className="block italic text-cream/75"><EditableText id="components-services-ServicesExplorer-2">{"areas"}</EditableText></span>
+          <p className="font-serif text-4xl leading-[1.1] tracking-tight text-cream sm:text-5xl"><EditableText id="components-services-ServicesExplorer-1">{"Practice "}</EditableText><span className="block italic text-cream/90"><EditableText id="components-services-ServicesExplorer-2">{"areas"}</EditableText></span>
           </p>
 
           <EditableLink contentId="components-services-ServicesExplorer-3"
@@ -48,7 +48,7 @@ export function ServicesExplorer() {
                 className="absolute inset-x-0 -top-px h-px origin-left scale-x-0 bg-rust transition-transform duration-500 ease-out group-hover:scale-x-100"
               />
 
-              <span className="font-sans text-xs font-medium tracking-[0.15em] text-rust sm:pt-3">
+              <span className="font-sans text-xs font-medium tracking-[0.15em] text-cream/90 sm:pt-3">
                 <EditableText id="components-services-ServicesExplorer-5" dynamic>{area.index}</EditableText>
               </span>
 
@@ -56,7 +56,7 @@ export function ServicesExplorer() {
                 <h2 className="font-serif text-2xl leading-snug text-cream transition-transform duration-500 group-hover:translate-x-1 sm:text-3xl">
                   <EditableText id="components-services-ServicesExplorer-6" dynamic>{area.title}</EditableText>
                 </h2>
-                <p className="mt-4 max-w-2xl font-sans text-base leading-7 text-cream/65 transition-colors duration-500 group-hover:text-cream/85">
+                <p className="mt-4 max-w-2xl font-sans text-base leading-7 text-cream/90 transition-colors duration-500 group-hover:text-cream/90">
                   <EditableText id="components-services-ServicesExplorer-7" dynamic>{area.description}</EditableText>
                 </p>
               </div>

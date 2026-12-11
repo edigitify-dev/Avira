@@ -61,23 +61,23 @@ export default async function InsightDetailPage({ params, searchParams }: Insigh
             <BrandWatermark tone="deep-teal" />
             <div className="mx-auto max-w-[88rem]">
               <StaggerItem>
-                <EditableLink contentId="app-insights--slug--page-1" nextLink href="/insights" className="inline-flex items-center gap-3 font-sans text-xs font-medium text-ink/70 outline-offset-4 hover:text-forest focus-visible:outline-2 focus-visible:outline-forest">
+                <EditableLink contentId="app-insights--slug--page-1" nextLink href="/insights" className="inline-flex items-center gap-3 font-sans text-xs font-medium text-ink/90 outline-offset-4 hover:text-forest focus-visible:outline-2 focus-visible:outline-forest">
                   <ArrowLeft aria-hidden className="h-4 w-4" /><EditableText id="app-insights--slug--page-2">{" Back to insights"}</EditableText></EditableLink>
               </StaggerItem>
               <StaggerItem className="mt-14">
                 <p className="font-sans text-sm font-medium uppercase tracking-[0.2em] text-forest"><EditableText id="app-insights--slug--page-3" dynamic>{insight.category}</EditableText></p>
-                <h1 className="mt-5 max-w-5xl text-balance font-serif text-[calc(3rem_-_2px)] leading-[1.08] tracking-tight text-ink sm:text-6xl lg:text-7xl"><EditableText id="app-insights--slug--page-4" dynamic>{insight.title}</EditableText></h1>
+                <h1 className="mt-5 max-w-5xl text-balance font-serif text-[calc(3rem_-_2px_+_var(--site-font-increase))] leading-[1.08] tracking-tight text-ink sm:text-6xl lg:text-7xl"><EditableText id="app-insights--slug--page-4" dynamic>{insight.title}</EditableText></h1>
               </StaggerItem>
               <StaggerItem>
-                <p className="mt-7 max-w-2xl font-sans text-base leading-8 text-ink/75 sm:text-lg"><EditableText id="app-insights--slug--page-5" dynamic>{insight.summary}</EditableText></p>
-                <div className="mt-10 flex flex-wrap items-center gap-x-5 gap-y-3 font-sans text-xs text-ink/70">
+                <p className="mt-7 max-w-2xl font-sans text-base leading-8 text-ink/90 sm:text-lg"><EditableText id="app-insights--slug--page-5" dynamic>{insight.summary}</EditableText></p>
+                <div className="mt-10 flex flex-wrap items-center gap-x-5 gap-y-3 font-sans text-xs text-ink/90">
                   <span className="font-medium text-ink"><EditableText id="app-insights--slug--page-6">{insight.author || "Avira Editorial"}</EditableText></span>
                   <span aria-hidden>·</span>
                   <time dateTime={insight.date}><EditableText id="app-insights--slug--page-7" dynamic>{formatInsightDate(insight.date)}</EditableText></time>
                   <span aria-hidden>·</span>
                   <span>{getReadingTime(insight)}<EditableText id="app-insights--slug--page-8">{" min read"}</EditableText></span>
                 </div>
-                {insight.sample !== false && <p className="mt-4 font-sans text-xs text-ink/60"><EditableText id="app-insights--slug--page-9">{"Sample article · Illustrative content"}</EditableText></p>}
+                {insight.sample !== false && <p className="mt-4 font-sans text-xs text-ink/90"><EditableText id="app-insights--slug--page-9">{"Sample article · Illustrative content"}</EditableText></p>}
               </StaggerItem>
             </div>
           </Section>
@@ -91,8 +91,8 @@ export default async function InsightDetailPage({ params, searchParams }: Insigh
                     <ol className="mt-6 flex flex-col gap-5">
                       {insight.sections.map((section, index) => (
                         <li key={section.id}>
-                          <EditableLink contentId="app-insights--slug--page-11" href={`#${section.id}`} className="group flex gap-3 font-sans text-xs leading-6 text-ink/70 outline-offset-4 hover:text-forest focus-visible:outline-2 focus-visible:outline-forest">
-                            <span className="text-forest/60">0{index + 1}</span>
+                          <EditableLink contentId="app-insights--slug--page-11" href={`#${section.id}`} className="group flex gap-3 font-sans text-xs leading-6 text-ink/90 outline-offset-4 hover:text-forest focus-visible:outline-2 focus-visible:outline-forest">
+                            <span className="text-forest">0{index + 1}</span>
                             <span><EditableText id="app-insights--slug--page-12" dynamic>{section.heading}</EditableText></span>
                           </EditableLink>
                         </li>
@@ -106,12 +106,12 @@ export default async function InsightDetailPage({ params, searchParams }: Insigh
               <div className="min-w-0 max-w-3xl">
                 <StaggerItem>
                   {insight.image && <div className="relative mb-10 aspect-[16/10] overflow-hidden bg-cream"><EditableImage contentId="article-cover" src={insight.image} alt={insight.imageAlt || insight.title} fill unoptimized sizes="(max-width: 1024px) 100vw, 65vw" className="object-cover" /></div>}
-                  <p className="font-serif text-2xl leading-relaxed text-ink sm:text-[calc(2rem_-_2px)]"><EditableText id="app-insights--slug--page-13" dynamic>{insight.introduction}</EditableText></p>
+                  <p className="font-serif text-2xl leading-relaxed text-ink sm:text-[calc(2rem_-_2px_+_var(--site-font-increase))]"><EditableText id="app-insights--slug--page-13" dynamic>{insight.introduction}</EditableText></p>
                   {insight.takeaways.length > 0 && <div className="my-12 bg-cream/60 p-7 sm:p-9">
                     <h2 className="font-sans text-xs font-semibold uppercase tracking-[0.2em] text-forest"><EditableText id="app-insights--slug--page-14">{"At a glance"}</EditableText></h2>
                     <ul className="mt-6 space-y-5">
                       {insight.takeaways.map((takeaway, index) => (
-                        <li key={takeaway} className="flex gap-4 font-sans text-sm leading-7 text-ink/80">
+                        <li key={takeaway} className="flex gap-4 font-sans text-sm leading-7 text-ink/90">
                           <span aria-hidden className="font-serif text-lg text-forest">0{index + 1}</span>
                           <span><EditableText id="app-insights--slug--page-15" dynamic>{takeaway}</EditableText></span>
                         </li>
@@ -127,7 +127,7 @@ export default async function InsightDetailPage({ params, searchParams }: Insigh
                     </StaggerItem>
                     {section.paragraphs.map((paragraph) => (
                       <StaggerItem key={paragraph}>
-                        <p className="mt-6 font-sans text-base leading-8 text-ink/80"><EditableText id="app-insights--slug--page-17" dynamic>{paragraph}</EditableText></p>
+                        <p className="mt-6 font-sans text-base leading-8 text-ink/90"><EditableText id="app-insights--slug--page-17" dynamic>{paragraph}</EditableText></p>
                       </StaggerItem>
                     ))}
                     {index === 0 && insight.quote && (

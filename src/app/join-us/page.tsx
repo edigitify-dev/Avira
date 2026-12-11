@@ -36,10 +36,10 @@ export default function JoinUsPage() {
                 <p className="max-w-xl font-serif text-2xl leading-relaxed text-ink sm:text-3xl"><EditableText id="app-join-us-page-7">{"At Avira, the quality of our work and the culture in which we practise law matter equally."}</EditableText></p>
               </StaggerItem>
               <StaggerItem>
-                <p className="mt-7 max-w-xl font-sans text-sm leading-8 text-ink/75 sm:text-base"><EditableText id="app-join-us-page-8">{"We value depth of expertise, independence of thought and the willingness to bring a considered point of view to the work. We place importance on deepening our understanding of our practice areas and engaging with developments in the law that inform and shape our work."}</EditableText></p>
+                <p className="mt-7 max-w-xl font-sans text-sm leading-8 text-ink/90 sm:text-base"><EditableText id="app-join-us-page-8">{"We value depth of expertise, independence of thought and the willingness to bring a considered point of view to the work. We place importance on deepening our understanding of our practice areas and engaging with developments in the law that inform and shape our work."}</EditableText></p>
               </StaggerItem>
               <StaggerItem>
-                <p className="mt-5 max-w-xl font-sans text-sm leading-8 text-ink/75 sm:text-base"><EditableText id="app-join-us-page-9">{"Our professional relationships are grounded in mutual respect and trust. We regard collegiality, generosity in sharing knowledge and experience, and recognition of individual contributions as integral to the professional culture at Avira."}</EditableText></p>
+                <p className="mt-5 max-w-xl font-sans text-sm leading-8 text-ink/90 sm:text-base"><EditableText id="app-join-us-page-9">{"Our professional relationships are grounded in mutual respect and trust. We regard collegiality, generosity in sharing knowledge and experience, and recognition of individual contributions as integral to the professional culture at Avira."}</EditableText></p>
               </StaggerItem>
             </div>
           </div>
@@ -53,7 +53,7 @@ export default function JoinUsPage() {
             </StaggerItem>
             <div>
               <StaggerItem>
-                <p className="max-w-xl font-sans text-base leading-8 text-ink/75"><EditableText id="app-join-us-page-12">{"We welcome applications from lawyers at different levels of experience. If you would like to be considered, please write to"}</EditableText><EditableText id="app-join-us-page-13" dynamic>{" "}</EditableText>
+                <p className="max-w-xl font-sans text-base leading-8 text-ink/90"><EditableText id="app-join-us-page-12">{"We welcome applications from lawyers at different levels of experience. If you would like to be considered, please write to"}</EditableText><EditableText id="app-join-us-page-13" dynamic>{" "}</EditableText>
                   <EditableLink contentId="app-join-us-page-14" href={`mailto:${careersEmail}`} className="font-medium text-forest underline decoration-forest/40 underline-offset-4 outline-offset-4 hover:decoration-forest focus-visible:outline-2 focus-visible:outline-forest">
                     <EditableText id="app-join-us-page-15" dynamic>{careersEmail}</EditableText>
                   </EditableLink><EditableText id="app-join-us-page-16" dynamic>{" "}</EditableText><EditableText id="app-join-us-page-17">{"with your CV. A short note about the work that interests you is welcome."}</EditableText></p>
@@ -72,12 +72,12 @@ export default function JoinUsPage() {
         <Section id="internships" theme="forest" stagger className="isolate">
           <div className="mx-auto grid max-w-[88rem] gap-10 lg:grid-cols-[1fr_1.1fr] lg:gap-20 xl:gap-28">
             <StaggerItem>
-              <p className="font-sans text-sm font-medium uppercase tracking-[0.2em] text-cream/70"><EditableText id="app-join-us-page-20">{"02 / Law students"}</EditableText></p>
+              <p className="font-sans text-sm font-medium uppercase tracking-[0.2em] text-cream/90"><EditableText id="app-join-us-page-20">{"02 / Law students"}</EditableText></p>
               <h2 className="mt-5 font-serif text-4xl leading-tight tracking-tight sm:text-5xl"><EditableText id="app-join-us-page-21">{"Internships"}</EditableText></h2>
             </StaggerItem>
             <div>
               <StaggerItem>
-                <p className="max-w-xl font-sans text-base leading-8 text-cream/85"><EditableText id="app-join-us-page-22">{"We welcome internship applications from law students throughout the year. To apply, send your CV, year of study and preferred internship dates to"}</EditableText><EditableText id="app-join-us-page-23" dynamic>{" "}</EditableText>
+                <p className="max-w-xl font-sans text-base leading-8 text-cream/90"><EditableText id="app-join-us-page-22">{"We welcome internship applications from law students throughout the year. To apply, send your CV, year of study and preferred internship dates to"}</EditableText><EditableText id="app-join-us-page-23" dynamic>{" "}</EditableText>
                   <EditableLink contentId="app-join-us-page-24" href={`mailto:${careersEmail}`} className="font-medium text-cream underline decoration-cream/40 underline-offset-4 outline-offset-4 hover:decoration-cream focus-visible:outline-2 focus-visible:outline-cream">
                     <EditableText id="app-join-us-page-25" dynamic>{careersEmail}</EditableText>
                   </EditableLink>.

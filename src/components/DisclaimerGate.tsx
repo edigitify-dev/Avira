@@ -48,7 +48,7 @@ export function DisclaimerGate() {
           >
             <h2 className="font-serif text-2xl text-ink sm:text-3xl">Disclaimer</h2>
 
-            <div className="mt-6 space-y-4 font-sans text-sm leading-6 text-ink/70">
+            <div className="mt-6 space-y-4 font-sans text-sm leading-6 text-ink/90">
               <p>
                 The rules of the Bar Council of India prohibit law firms from
                 soliciting work or advertising in any manner. By clicking on

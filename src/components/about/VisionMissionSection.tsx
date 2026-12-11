@@ -37,7 +37,7 @@ export function VisionMissionSection() {
     >
       <BrandWatermark tone="sand" />
       <StaggerItem>
-        <p className="font-sans text-xs font-medium uppercase tracking-[0.2em] text-cream/50"><EditableText id="components-about-VisionMissionSection-1">{"What drives us"}</EditableText></p>
+        <p className="font-sans text-xs font-medium uppercase tracking-[0.2em] text-cream/90"><EditableText id="components-about-VisionMissionSection-1">{"What drives us"}</EditableText></p>
       </StaggerItem>
 
       {/*
@@ -61,7 +61,7 @@ export function VisionMissionSection() {
                 className="flex flex-col justify-between gap-10 py-12 sm:px-10 sm:py-16"
               >
                 <div className="flex items-baseline gap-4">
-                  <span className="font-sans text-xs text-cream/35">
+                  <span className="font-sans text-xs text-cream/90">
                     {pillar.index}
                   </span>
                   <span className="font-sans text-xs font-medium uppercase tracking-[0.2em] text-rust">
@@ -72,7 +72,7 @@ export function VisionMissionSection() {
                 <motion.p
                   animate={{ opacity: isOther ? 0.4 : 1 }}
                   transition={transitionPremium}
-                  className="font-serif text-xl leading-[1.4] text-cream sm:text-2xl lg:text-[calc(2rem_-_2px)]"
+                  className="font-serif text-xl leading-[1.4] text-cream sm:text-2xl lg:text-[calc(2rem_-_2px_+_var(--site-font-increase))]"
                 >
                   <EditableText id="vision-statement" dynamic>{pillar.statement}</EditableText>
                 </motion.p>

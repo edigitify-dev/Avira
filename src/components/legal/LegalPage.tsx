@@ -26,8 +26,8 @@ export function LegalPage({ title, intro, lastUpdated, blocks }: Props) {
       <StaggerItem className="max-w-3xl pt-8">
         <p className="font-sans text-xs font-medium uppercase tracking-[0.2em] text-rust"><EditableText id="components-legal-LegalPage-1">{"Legal"}</EditableText></p>
         <h1 className="mt-5 font-serif text-4xl leading-[1.1] text-ink sm:text-5xl"><EditableText id="components-legal-LegalPage-2" dynamic>{title}</EditableText></h1>
-        {lastUpdated && <p className="mt-4 font-sans text-sm text-ink/65"><EditableText id="components-legal-LegalPage-3">{"Last updated: "}</EditableText><EditableText id="components-legal-LegalPage-4" dynamic>{lastUpdated}</EditableText></p>}
-        {intro && <p className="mt-6 font-sans text-base leading-7 text-ink/65"><EditableText id="components-legal-LegalPage-5" dynamic>{intro}</EditableText></p>}
+        {lastUpdated && <p className="mt-4 font-sans text-sm text-ink/90"><EditableText id="components-legal-LegalPage-3">{"Last updated: "}</EditableText><EditableText id="components-legal-LegalPage-4" dynamic>{lastUpdated}</EditableText></p>}
+        {intro && <p className="mt-6 font-sans text-base leading-7 text-ink/90"><EditableText id="components-legal-LegalPage-5" dynamic>{intro}</EditableText></p>}
       </StaggerItem>
 
       <StaggerItem className="flex max-w-3xl flex-col gap-10">
@@ -39,7 +39,7 @@ export function LegalPage({ title, intro, lastUpdated, blocks }: Props) {
             {block.paragraphs?.map((p, pi) => (
               <p
                 key={pi}
-                className={`font-sans text-base leading-7 text-ink/65 ${
+                className={`font-sans text-base leading-7 text-ink/90 ${
                   block.heading || pi > 0 ? "mt-4" : ""
                 }`}
               >
@@ -49,7 +49,7 @@ export function LegalPage({ title, intro, lastUpdated, blocks }: Props) {
             {block.items && (
               <ul className="mt-4 flex flex-col gap-3">
                 {block.items.map((item) => (
-                  <li key={item} className="flex items-start gap-3 font-sans text-base leading-7 text-ink/65">
+                  <li key={item} className="flex items-start gap-3 font-sans text-base leading-7 text-ink/90">
                     <span className="mt-3 h-1 w-1 shrink-0 rounded-full bg-ink/40" aria-hidden />
                     <EditableText id="components-legal-LegalPage-7" dynamic>{item}</EditableText>
                   </li>
@@ -57,7 +57,7 @@ export function LegalPage({ title, intro, lastUpdated, blocks }: Props) {
               </ul>
             )}
             {block.closingParagraphs?.map((paragraph, pi) => (
-              <p key={pi} className="mt-4 font-sans text-base leading-7 text-ink/65">
+              <p key={pi} className="mt-4 font-sans text-base leading-7 text-ink/90">
                 {typeof paragraph === "string" ? <EditableText id={`legal-copy-${i}-${pi}`} dynamic>{paragraph}</EditableText> : paragraph}
               </p>
             ))}
@@ -67,7 +67,7 @@ export function LegalPage({ title, intro, lastUpdated, blocks }: Props) {
                   <EditableText id="components-legal-LegalPage-8" dynamic>{subsection.heading}</EditableText>
                 </h3>
                 {subsection.paragraphs.map((paragraph, pi) => (
-                  <p key={pi} className="mt-4 font-sans text-base leading-7 text-ink/65">
+                  <p key={pi} className="mt-4 font-sans text-base leading-7 text-ink/90">
                     {typeof paragraph === "string" ? <EditableText id={`legal-copy-${i}-${pi}`} dynamic>{paragraph}</EditableText> : paragraph}
                   </p>
                 ))}

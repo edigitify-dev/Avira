@@ -15,12 +15,12 @@ export function OurStorySection() {
       <StaggerItem className="max-w-lg">
         <p className="font-sans text-xs font-medium uppercase tracking-[0.2em] text-rust"><EditableText id="components-about-OurStorySection-1">{"Our story"}</EditableText></p>
         <h2 className="mt-4 font-serif text-4xl leading-tight text-ink sm:text-5xl"><EditableText id="components-about-OurStorySection-2">{"A practice built one relationship at a time"}</EditableText></h2>
-        <p className="mt-6 font-sans text-base leading-7 text-ink/65"><EditableText id="components-about-OurStorySection-3">{"We never set out to be the biggest firm in the room  only the one clients actually wanted to call first. That meant saying no to volume in favour of depth: fewer matters, held by fewer hands, each one led by a partner who knows the business behind the paperwork."}</EditableText></p>
-        <p className="mt-5 font-sans text-base leading-7 text-ink/65"><EditableText id="components-about-OurStorySection-4">{"A decade later, the practice has grown into a pan-India bench with cross-border reach, but the operating principle hasn't moved. Every engagement is still built around direct access, plain-spoken advice, and outcomes the client can point to."}</EditableText></p>
+        <p className="mt-6 font-sans text-base leading-7 text-ink/90"><EditableText id="components-about-OurStorySection-3">{"We never set out to be the biggest firm in the room  only the one clients actually wanted to call first. That meant saying no to volume in favour of depth: fewer matters, held by fewer hands, each one led by a partner who knows the business behind the paperwork."}</EditableText></p>
+        <p className="mt-5 font-sans text-base leading-7 text-ink/90"><EditableText id="components-about-OurStorySection-4">{"A decade later, the practice has grown into a pan-India bench with cross-border reach, but the operating principle hasn't moved. Every engagement is still built around direct access, plain-spoken advice, and outcomes the client can point to."}</EditableText></p>
 
         <blockquote className="mt-9 border-l-2 border-rust py-1 pl-6">
           <p className="font-serif text-xl italic leading-relaxed text-ink"><EditableText id="components-about-OurStorySection-5">{"“We built Avira around a simple idea, that legal counsel should feel like a partner in the room, not a vendor on retainer.”"}</EditableText></p>
-          <footer className="mt-4 font-sans text-xs font-medium uppercase tracking-[0.15em] text-ink/50"><EditableText id="components-about-OurStorySection-6">{"Arjun Malhotra — Managing Partner"}</EditableText></footer>
+          <footer className="mt-4 font-sans text-xs font-medium uppercase tracking-[0.15em] text-ink/90"><EditableText id="components-about-OurStorySection-6">{"Arjun Malhotra — Managing Partner"}</EditableText></footer>
         </blockquote>
       </StaggerItem>
 

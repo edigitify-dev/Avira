@@ -30,8 +30,8 @@ export default async function InsightsPage() {
                 <h1 className="-ml-1 mt-5 w-fit self-start text-left font-serif text-6xl leading-[1.02] tracking-tight text-ink sm:text-8xl"><EditableText id="app-insights-page-2">{"Insights"}</EditableText></h1>
               </StaggerItem>
               <StaggerItem>
-                <p className="max-w-md font-sans text-base leading-8 text-ink/75"><EditableText id="app-insights-page-4">{"A closer look at the decisions, developments and questions shaping the law."}</EditableText></p>
-                {/* <p className="mt-5 font-sans text-xs text-ink/60"><EditableText id="app-insights-page-5">{"Insights · The Avira journal"}</EditableText></p> */}
+                <p className="max-w-md font-sans text-base leading-8 text-ink/90"><EditableText id="app-insights-page-4">{"A closer look at the decisions, developments and questions shaping the law."}</EditableText></p>
+                {/* <p className="mt-5 font-sans text-xs text-ink/90"><EditableText id="app-insights-page-5">{"Insights · The Avira journal"}</EditableText></p> */}
               </StaggerItem>
             </div>
           </div>
@@ -49,8 +49,8 @@ export default async function InsightsPage() {
                 <h2 className="mt-6 font-serif text-4xl leading-[1.13] tracking-tight text-ink sm:text-5xl">
                   <EditableLink contentId="app-insights-page-10" nextLink href={`/insights/${featured.slug}`} className="outline-offset-4 hover:text-forest focus-visible:outline-2 focus-visible:outline-forest"><EditableText id="app-insights-page-11" dynamic>{featured.title}</EditableText></EditableLink>
                 </h2>
-                <p className="mt-6 max-w-lg font-sans text-sm leading-7 text-ink/70"><EditableText id="app-insights-page-12" dynamic>{featured.summary}</EditableText></p>
-                <div className="mt-7 flex flex-wrap items-center gap-x-5 gap-y-2 font-sans text-xs text-ink/65">
+                <p className="mt-6 max-w-lg font-sans text-sm leading-7 text-ink/90"><EditableText id="app-insights-page-12" dynamic>{featured.summary}</EditableText></p>
+                <div className="mt-7 flex flex-wrap items-center gap-x-5 gap-y-2 font-sans text-xs text-ink/90">
                   <time dateTime={featured.date}><EditableText id="app-insights-page-13" dynamic>{formatInsightDate(featured.date)}</EditableText></time>
                   <span aria-hidden>·</span>
                   <span>{getReadingTime(featured)}<EditableText id="app-insights-page-14">{" min read"}</EditableText></span>
@@ -68,7 +68,7 @@ export default async function InsightsPage() {
                 <p className="font-sans text-sm font-medium uppercase tracking-[0.2em] text-forest"><EditableText id="app-insights-page-17">{"From the journal"}</EditableText></p>
                 <h2 className="mt-4 font-serif text-4xl tracking-tight sm:text-5xl"><EditableText id="app-insights-page-18">{"Explore our insights"}</EditableText></h2>
               </div>
-              <p className="max-w-xs font-sans text-sm leading-6 text-ink/70"><EditableText id="app-insights-page-19">{"Different questions. The same commitment to clarity."}</EditableText></p>
+              <p className="max-w-xs font-sans text-sm leading-6 text-ink/90"><EditableText id="app-insights-page-19">{"Different questions. The same commitment to clarity."}</EditableText></p>
             </StaggerItem>
             <StaggerItem><InsightsCollection items={insights} /></StaggerItem>
           </div>

@@ -19,11 +19,11 @@ export function ServicesHero() {
             <p className="font-sans text-sm font-medium uppercase tracking-[0.2em] text-rust"><EditableText id="components-services-ServicesHero-eyebrow">{"Our Expertise"}</EditableText></p>
             <span className="block h-px w-14 bg-rust/50" />
           </div>
-          <h1 className="mt-5 font-serif text-5xl leading-[1.05] text-ink sm:text-6xl lg:text-[calc(4.25rem_-_2px)]"><EditableText id="components-services-ServicesHero-heading">{"What we do"}</EditableText></h1>
+          <h1 className="mt-5 font-serif text-5xl leading-[1.05] text-ink sm:text-6xl lg:text-[calc(4.25rem_-_2px_+_var(--site-font-increase))]"><EditableText id="components-services-ServicesHero-heading">{"What we do"}</EditableText></h1>
         </StaggerItem>
 
         <StaggerItem className="lg:col-span-5">
-          <p className="max-w-md border-l-2 border-rust pl-6 font-sans text-base leading-7 text-ink/65"><EditableText id="components-services-ServicesHero-3">{"Our practice spans a range of legal disciplines, with expertise across contentious, transactional and advisory matters."}</EditableText></p>
+          <p className="max-w-md border-l-2 border-rust pl-6 font-sans text-base leading-7 text-ink/90"><EditableText id="components-services-ServicesHero-3">{"Our practice spans a range of legal disciplines, with expertise across contentious, transactional and advisory matters."}</EditableText></p>
         </StaggerItem>
       </div>
     </Section>

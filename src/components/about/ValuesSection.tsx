@@ -36,16 +36,16 @@ export function ValuesSection() {
       className="flex flex-col items-center gap-16"
     >
       <StaggerItem className="max-w-xl text-center">
-        <p className="font-sans text-xs font-medium uppercase tracking-[0.2em] text-cream/60"><EditableText id="components-about-ValuesSection-1">{"What we stand for"}</EditableText></p>
+        <p className="font-sans text-xs font-medium uppercase tracking-[0.2em] text-cream/90"><EditableText id="components-about-ValuesSection-1">{"What we stand for"}</EditableText></p>
         <h2 className="mt-4 font-serif text-4xl leading-tight sm:text-5xl"><EditableText id="components-about-ValuesSection-2">{"The principles behind the practice"}</EditableText></h2>
       </StaggerItem>
 
       <div className="grid w-full grid-cols-1 gap-x-10 gap-y-12 sm:grid-cols-2 lg:grid-cols-4">
         {values.map(({ icon: Icon, title, body }) => (
           <StaggerItem key={title} className="flex flex-col items-start">
-            <Icon className="h-7 w-7 text-cream/80" strokeWidth={1.5} />
+            <Icon className="h-7 w-7 text-cream/90" strokeWidth={1.5} />
             <p className="mt-6 font-serif text-xl text-cream"><EditableText id="components-about-ValuesSection-4" dynamic>{title}</EditableText></p>
-            <p className="mt-4 font-sans text-sm leading-6 text-cream/60">
+            <p className="mt-4 font-sans text-sm leading-6 text-cream/90">
               <EditableText id="components-about-ValuesSection-5" dynamic>{body}</EditableText>
             </p>
           </StaggerItem>

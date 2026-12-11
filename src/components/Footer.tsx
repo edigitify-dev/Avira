@@ -41,24 +41,24 @@ export function Footer() {
             height={120}
             className="h-16 w-auto brightness-0 invert sm:h-20"
           />
-          <p className="mt-4 max-w-xs font-sans text-sm leading-6 text-cream/60"><EditableText id="components-Footer-2" scope="site">{"A considered approach to law, in principle and in practice."}</EditableText></p>
+          <p className="mt-4 max-w-xs font-sans text-sm leading-6 text-cream/90"><EditableText id="components-Footer-2" scope="site">{"A considered approach to law, in principle and in practice."}</EditableText></p>
           <EditableLink contentId="components-Footer-3" scope="site"
             href="https://www.linkedin.com/company/aviralaw/"
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-5 inline-flex min-h-11 items-center gap-3 font-sans text-sm font-medium tracking-wide text-cream/75 outline-offset-4 transition-colors hover:text-cream focus-visible:outline-2 focus-visible:outline-cream motion-reduce:transition-none"
+            className="mt-5 inline-flex min-h-11 items-center gap-3 font-sans text-sm font-medium tracking-wide text-cream/90 outline-offset-4 transition-colors hover:text-cream focus-visible:outline-2 focus-visible:outline-cream motion-reduce:transition-none"
           ><EditableText id="components-Footer-4" scope="site">{"LinkedIn"}</EditableText><ArrowUpRight aria-hidden className="h-4 w-4" strokeWidth={1.5} />
           </EditableLink>
         </StaggerItem>
 
         <StaggerItem>
-          <p className="font-sans text-xs font-medium uppercase tracking-[0.15em] text-cream/40"><EditableText id="components-Footer-5" scope="site">{"Quick Links"}</EditableText></p>
+          <p className="font-sans text-xs font-medium uppercase tracking-[0.15em] text-cream/90"><EditableText id="components-Footer-5" scope="site">{"Quick Links"}</EditableText></p>
           <ul className="mt-5 flex flex-col gap-3">
             {quickLinks.map((item) => (
               <li key={item.label}>
                 <EditableLink contentId="components-Footer-6" scope="site" nextLink
                   href={item.href}
-                  className="font-sans text-sm text-cream/70 transition-colors hover:text-cream"
+                  className="font-sans text-sm text-cream/90 transition-colors hover:text-cream"
                 >
                   <EditableText id="components-Footer-7" dynamic scope="site">{item.label}</EditableText>
                 </EditableLink>
@@ -68,13 +68,13 @@ export function Footer() {
         </StaggerItem>
 
         <StaggerItem>
-          <p className="font-sans text-xs font-medium uppercase tracking-[0.15em] text-cream/40"><EditableText id="components-Footer-8" scope="site">{"Expertise"}</EditableText></p>
+          <p className="font-sans text-xs font-medium uppercase tracking-[0.15em] text-cream/90"><EditableText id="components-Footer-8" scope="site">{"Expertise"}</EditableText></p>
           <ul className="mt-5 flex flex-col gap-3">
             {practiceAreas.map((item) => (
               <li key={item.slug}>
                 <EditableLink contentId="components-Footer-9" scope="site" nextLink
                   href={`/services#${item.slug}`}
-                  className="font-sans text-sm text-cream/70 transition-colors hover:text-cream"
+                  className="font-sans text-sm text-cream/90 transition-colors hover:text-cream"
                 >
                   <EditableText id="components-Footer-10" dynamic scope="site">{item.title}</EditableText>
                 </EditableLink>
@@ -84,30 +84,30 @@ export function Footer() {
         </StaggerItem>
 
         <StaggerItem>
-          <p className="font-sans text-xs font-medium uppercase tracking-[0.15em] text-cream/40"><EditableText id="components-Footer-11" scope="site">{"Contact"}</EditableText></p>
-          <ul className="mt-5 flex flex-col gap-3 font-sans text-sm text-cream/70">
+          <p className="font-sans text-xs font-medium uppercase tracking-[0.15em] text-cream/90"><EditableText id="components-Footer-11" scope="site">{"Contact"}</EditableText></p>
+          <ul className="mt-5 flex flex-col gap-3 font-sans text-sm text-cream/90">
             <li className="flex min-w-0 items-center gap-3">
-              <Mail className="h-4 w-4 shrink-0 text-rust" strokeWidth={1.5} />
+              <Mail className="h-4 w-4 shrink-0 text-cream/90" strokeWidth={1.5} />
               <EditableLink contentId="components-Footer-12" scope="site" href="mailto:info@aviralaw.com" className="min-w-0 break-words transition-colors hover:text-cream"><EditableText id="components-Footer-13" scope="site">{"info@aviralaw.com"}</EditableText></EditableLink>
             </li>
             <li className="flex items-center gap-3">
-              <Phone className="h-4 w-4 shrink-0 text-rust" strokeWidth={1.5} />
+              <Phone className="h-4 w-4 shrink-0 text-cream/90" strokeWidth={1.5} />
               <EditableLink contentId="components-Footer-14" scope="site" href="tel:+919818893922" className="transition-colors hover:text-cream">
                 +91 – 9818893922
               </EditableLink>
             </li>
             <li className="flex items-center gap-3">
               <MapPin
-                className="h-4 w-4 shrink-0 text-rust"
+                className="h-4 w-4 shrink-0 text-cream/90"
                 strokeWidth={1.5}
               /><EditableText id="components-Footer-15" scope="site">{"Delhi NCR, India"}</EditableText></li>
           </ul>
         </StaggerItem>
 
         <StaggerItem>
-          <p className="font-sans text-xs font-medium uppercase tracking-[0.15em] text-cream/40"><EditableText id="components-Footer-16" scope="site">{"Newsletter"}</EditableText></p>
+          <p className="font-sans text-xs font-medium uppercase tracking-[0.15em] text-cream/90"><EditableText id="components-Footer-16" scope="site">{"Newsletter"}</EditableText></p>
           {subscribed ? (
-            <p className="mt-5 font-sans text-sm text-cream/70"><EditableText id="components-Footer-17" scope="site">{"Thanks for subscribing."}</EditableText></p>
+            <p className="mt-5 font-sans text-sm text-cream/90"><EditableText id="components-Footer-17" scope="site">{"Thanks for subscribing."}</EditableText></p>
           ) : (
             <form
               onSubmit={handleSubscribe}
@@ -119,7 +119,7 @@ export function Footer() {
                 aria-label="Email address"
                 placeholder="Your email"
                 autoComplete="email"
-                className="w-full border-b border-cream/25 bg-transparent pb-2 font-sans text-sm text-cream placeholder:text-cream/30 focus:border-cream focus:outline-none"
+                className="w-full border-b border-cream/25 bg-transparent pb-2 font-sans text-sm text-cream placeholder:text-cream/70 focus:border-cream focus:outline-none"
               />
               <button
                 type="submit"
@@ -131,15 +131,15 @@ export function Footer() {
       </div>
 
       <StaggerItem className="mt-16 flex flex-col items-center gap-4 border-t border-cream/10 pt-8 text-center">
-        <p className="font-sans text-xs text-cream/40"><EditableText id="components-Footer-19" scope="site">{"© 2026. Avira Law. All rights reserved."}</EditableText></p>
+        <p className="font-sans text-xs text-cream/90"><EditableText id="components-Footer-19" scope="site">{"© 2026. Avira Law. All rights reserved."}</EditableText></p>
         <div className="flex justify-center gap-6">
           <EditableLink contentId="components-Footer-20" scope="site" nextLink
             href="/disclaimer"
-            className="font-sans text-xs text-cream/40 transition-colors hover:text-cream"
+            className="font-sans text-xs text-cream/90 transition-colors hover:text-cream"
           ><EditableText id="components-Footer-21" scope="site">{"Disclaimer"}</EditableText></EditableLink>
           <EditableLink contentId="components-Footer-22" scope="site" nextLink
             href="/privacy-policy"
-            className="font-sans text-xs text-cream/40 transition-colors hover:text-cream"
+            className="font-sans text-xs text-cream/90 transition-colors hover:text-cream"
           ><EditableText id="components-Footer-23" scope="site">{"Privacy Policy"}</EditableText></EditableLink>
         </div>
       </StaggerItem>

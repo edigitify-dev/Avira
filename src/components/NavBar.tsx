@@ -54,7 +54,7 @@ export function NavBar() {
                 <EditableLink contentId="components-NavBar-3" scope="site" nextLink
                   href={link.href}
                   onClick={() => setMenuOpen(false)}
-                  className="whitespace-nowrap font-sans text-sm font-medium uppercase tracking-[0.15em] text-cream/80 transition-colors hover:text-cream"
+                  className="whitespace-nowrap font-sans text-sm font-medium uppercase tracking-[0.15em] text-cream/90 transition-colors hover:text-cream"
                 >
                   <EditableText id="components-NavBar-4" dynamic scope="site">{link.label}</EditableText>
                 </EditableLink>
@@ -85,7 +85,7 @@ export function NavBar() {
               <EditableLink contentId="components-NavBar-3" scope="site" nextLink
                 href={link.href}
                 onClick={() => setMenuOpen(false)}
-                className="block py-3 font-sans text-sm font-medium uppercase tracking-[0.15em] text-cream/80 outline-offset-4 hover:text-cream focus-visible:outline-2 focus-visible:outline-cream"
+                className="block py-3 font-sans text-sm font-medium uppercase tracking-[0.15em] text-cream/90 outline-offset-4 hover:text-cream focus-visible:outline-2 focus-visible:outline-cream"
               >
                 <EditableText id="components-NavBar-4" dynamic scope="site">{link.label}</EditableText>
               </EditableLink>

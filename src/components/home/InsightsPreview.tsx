@@ -10,7 +10,7 @@ export async function InsightsPreview() {
     <Section theme="light" stagger staggerChildren={0.12} className="flex flex-col gap-14">
       <StaggerItem className="max-w-2xl">
         <h2 className="font-serif text-4xl leading-tight text-ink sm:text-5xl"><EditableText id="components-home-InsightsPreview-1">{"Insights"}</EditableText></h2>
-        {/* <p className="mt-5 font-serif text-xl italic leading-relaxed text-ink/75"><EditableText id="components-home-InsightsPreview-2">{"Our Perspective."}</EditableText></p> */}
+        {/* <p className="mt-5 font-serif text-xl italic leading-relaxed text-ink/90"><EditableText id="components-home-InsightsPreview-2">{"Our Perspective."}</EditableText></p> */}
       </StaggerItem>
 
       <StaggerItem>

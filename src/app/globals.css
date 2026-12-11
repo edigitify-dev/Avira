@@ -1,6 +1,7 @@
 @import "tailwindcss";
 
 :root {
+  --site-font-increase: 5px;
   /* Ako brand palette (teal-to-sand, per brand board) */
   --color-danger: #973d35;
   --color-ink: #1f2b2a;
@@ -33,35 +34,48 @@ body {
 
 /* Shared public-site type scale; the CMS keeps Tailwind's default sizes. */
 .site-typography {
-  --text-xs: calc(0.875rem - 4px);
+  font-size: var(--text-base);
+  --text-xs: calc(0.875rem - 4px + var(--site-font-increase));
   --text-xs--line-height: 1.5;
-  --text-sm: calc(1rem - 5px);
+  --text-sm: calc(1rem - 5px + var(--site-font-increase));
   --text-sm--line-height: 1.5;
-  --text-base: calc(1.125rem - 5px);
+  --text-base: calc(1.125rem - 5px + var(--site-font-increase));
   --text-base--line-height: 1.6;
-  --text-lg: calc(1.25rem - 6px);
+  --text-lg: calc(1.25rem - 6px + var(--site-font-increase));
   --text-lg--line-height: 1.5;
-  --text-xl: calc(1.5rem - 7px);
+  --text-xl: calc(1.5rem - 7px + var(--site-font-increase));
   --text-xl--line-height: 1.4;
-  --text-2xl: calc(1.75rem - 8px);
+  --text-2xl: calc(1.75rem - 8px + var(--site-font-increase));
   --text-2xl--line-height: 1.35;
-  --text-3xl: calc(2.25rem - 10px);
+  --text-3xl: calc(2.25rem - 10px + var(--site-font-increase));
   --text-3xl--line-height: 1.2;
-  --text-4xl: calc(2.625rem - 12px);
+  --text-4xl: calc(2.625rem - 12px + var(--site-font-increase));
   --text-4xl--line-height: 1.15;
-  --text-5xl: calc(3.5rem - 15px);
+  --text-5xl: calc(3.5rem - 15px + var(--site-font-increase));
   --text-5xl--line-height: 1.1;
-  --text-6xl: calc(4.25rem - 18px);
+  --text-6xl: calc(4.25rem - 18px + var(--site-font-increase));
   --text-6xl--line-height: 1.05;
-  --text-7xl: calc(5rem - 21px);
+  --text-7xl: calc(5rem - 21px + var(--site-font-increase));
   --text-7xl--line-height: 1.05;
-  --text-8xl: calc(6.5rem - 25px);
+  --text-8xl: calc(6.5rem - 25px + var(--site-font-increase));
   --text-8xl--line-height: 1.05;
 }
 
 .section-gutter-inset {
   left: 1.5rem;
   right: 1.5rem;
+}
+
+/* A restrained ink impression that takes on the section's paper color. */
+.pattern-engraving {
+  opacity: 0.34;
+  mix-blend-mode: multiply;
+  mask-image: radial-gradient(
+    ellipse closest-side at 50% 50%,
+    #000 45%,
+    rgb(0 0 0 / 0.8) 70%,
+    rgb(0 0 0 / 0.2) 100%
+  );
 }
 
 @media (min-width: 640px) {

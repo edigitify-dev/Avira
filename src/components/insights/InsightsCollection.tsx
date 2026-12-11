@@ -22,14 +22,14 @@ export function InsightsCollection({ items }: { items: Insight[] }) {
             className={`cursor-pointer border px-4 py-3 font-sans text-xs font-medium outline-offset-4 transition-colors focus-visible:outline-2 focus-visible:outline-forest motion-reduce:transition-none ${
               category === item
                 ? "border-ink bg-ink text-cream"
-                : "border-ink/20 text-ink/75 hover:border-forest hover:bg-paper"
+                : "border-ink/20 text-ink/90 hover:border-forest hover:bg-paper"
             }`}
           >
             <EditableText id="components-insights-InsightsCollection-1" dynamic>{item}</EditableText>
           </button>
         ))}
       </div>
-      <p role="status" className="mb-5 font-sans text-xs text-ink/65">
+      <p role="status" className="mb-5 font-sans text-xs text-ink/90">
         <EditableText id="components-insights-InsightsCollection-2" dynamic>{String(filtered.length).padStart(2, "0")}</EditableText> <EditableText id="components-insights-InsightsCollection-3" dynamic>{filtered.length === 1 ? "insight" : "insights"}</EditableText>
         {category !== "All insights" && ` in ${category}`}
       </p>

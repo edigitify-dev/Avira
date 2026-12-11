@@ -27,7 +27,7 @@ export function CopyInsightLink() {
         {status === "copied" ? <Check aria-hidden className="h-4 w-4" /> : <LinkIcon aria-hidden className="h-4 w-4" />}
         <EditableText id="components-insights-CopyInsightLink-1" dynamic>{status === "copied" ? "Link copied" : "Copy article link"}</EditableText>
       </button>
-      <p role="status" className="mt-2 font-sans text-xs leading-5 text-ink/65">
+      <p role="status" className="mt-2 font-sans text-xs leading-5 text-ink/90">
         {status === "copied" && "Ready to share."}
         {status === "error" && "Please copy the URL from your address bar."}
       </p>

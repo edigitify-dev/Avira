@@ -47,7 +47,7 @@ export function VikramProfile() {
             <div className="flex flex-wrap justify-center gap-3">
               <EditableLink contentId="components-about-VikramProfile-10"
                 href={`mailto:${VIKRAM_EMAIL}`}
-                className="inline-flex min-h-11 items-center justify-center gap-2 border border-cream/25 px-4 font-sans text-sm text-cream/80 transition-colors hover:border-cream/60 hover:text-cream focus-visible:outline-2 focus-visible:outline-cream motion-reduce:transition-none"
+                className="inline-flex min-h-11 items-center justify-center gap-2 border border-cream/25 px-4 font-sans text-sm text-cream/90 transition-colors hover:border-cream/60 hover:text-cream focus-visible:outline-2 focus-visible:outline-cream motion-reduce:transition-none"
               >
                 <Mail aria-hidden className="h-4 w-4" strokeWidth={1.5} /><EditableText id="components-about-VikramProfile-11">{"Email Vikram"}</EditableText>
               </EditableLink>
@@ -55,7 +55,7 @@ export function VikramProfile() {
                 href={VIKRAM_LINKEDIN}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex min-h-11 items-center justify-center gap-2 border border-cream/25 px-4 font-sans text-sm text-cream/80 transition-colors hover:border-cream/60 hover:text-cream focus-visible:outline-2 focus-visible:outline-cream motion-reduce:transition-none"
+                className="inline-flex min-h-11 items-center justify-center gap-2 border border-cream/25 px-4 font-sans text-sm text-cream/90 transition-colors hover:border-cream/60 hover:text-cream focus-visible:outline-2 focus-visible:outline-cream motion-reduce:transition-none"
               ><EditableText id="components-about-VikramProfile-13">{"LinkedIn"}</EditableText><ArrowUpRight aria-hidden className="h-4 w-4" strokeWidth={1.5} />
               </EditableLink>
             </div>
@@ -65,19 +65,19 @@ export function VikramProfile() {
 
       <StaggerItem className="min-w-0 md:col-span-7 lg:col-span-7">
         <div className="max-w-3xl">
-          <p className="font-sans text-lg font-medium uppercase tracking-[0.2em] text-cream/80 sm:text-xl">
+          <p className="font-sans text-lg font-medium uppercase tracking-[0.2em] text-cream/90 sm:text-xl">
             <EditableText id="components-about-VikramProfile-team-eyebrow">{"Our Team"}</EditableText>
           </p>
           <h2 className="mt-4 font-serif text-4xl leading-tight sm:text-5xl"><EditableText id="components-about-VikramProfile-3">{"Vikram Shah"}</EditableText></h2>
-          <p className="mt-3 font-sans text-sm text-cream/70"><EditableText id="components-about-VikramProfile-4">{"Founding Partner"}</EditableText></p>
+          <p className="mt-3 font-sans text-sm text-cream/90"><EditableText id="components-about-VikramProfile-4">{"Founding Partner"}</EditableText></p>
 
-          <p className="mt-8 font-sans text-base leading-8 text-cream/80">
+          <p className="mt-8 font-sans text-base leading-8 text-cream/90">
             <EditableText id="components-about-VikramProfile-intro" dynamic>{VIKRAM_INTRO}</EditableText>
           </p>
 
           <div className="mt-10 flex flex-col gap-6 pb-2">
             {biography.map((paragraph) => (
-              <p key={paragraph} className="font-sans text-base leading-8 text-cream/80">
+              <p key={paragraph} className="font-sans text-base leading-8 text-cream/90">
                 <EditableText id="components-about-VikramProfile-5" dynamic>{paragraph}</EditableText>
               </p>
             ))}

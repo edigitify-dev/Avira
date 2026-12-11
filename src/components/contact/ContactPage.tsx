@@ -66,8 +66,8 @@ export function ContactPage() {
           className="flex flex-col gap-10"
         >
           <StaggerItem className="flex flex-col gap-6">
-            <h1 className="font-serif text-[calc(2.75rem_-_2px)] leading-[1.08] text-ink sm:text-[calc(3.25rem_-_2px)] lg:text-6xl"><EditableText id="components-contact-ContactPage-1">{"Contact Us"}</EditableText></h1>
-            <p className="max-w-md font-sans text-base leading-7 text-ink/80"><EditableText id="components-contact-ContactPage-2">{"For new matters and general enquiries, please get in touch:"}</EditableText></p>
+            <h1 className="font-serif text-[calc(2.75rem_-_2px_+_var(--site-font-increase))] leading-[1.08] text-ink sm:text-[calc(3.25rem_-_2px_+_var(--site-font-increase))] lg:text-6xl"><EditableText id="components-contact-ContactPage-1">{"Contact Us"}</EditableText></h1>
+            <p className="max-w-md font-sans text-base leading-7 text-ink/90"><EditableText id="components-contact-ContactPage-2">{"For new matters and general enquiries, please get in touch:"}</EditableText></p>
           </StaggerItem>
 
           <StaggerItem className="flex flex-col gap-5">
@@ -75,12 +75,12 @@ export function ContactPage() {
               <span className="block font-semibold"><EditableText id="components-contact-ContactPage-3">{"Email:"}</EditableText></span>
               <EditableLink contentId="components-contact-ContactPage-4"
                 href="mailto:info@aviralaw.com"
-                className="transition-colors hover:text-ink/70"
+                className="transition-colors hover:text-ink/90"
               ><EditableText id="components-contact-ContactPage-5">{"info@aviralaw.com"}</EditableText></EditableLink>
             </ContactItem>
             <ContactItem icon={Phone}>
               <span className="block font-semibold"><EditableText id="components-contact-ContactPage-6">{"Telephone:"}</EditableText></span>
-              <EditableLink contentId="components-contact-ContactPage-7" href="tel:+919818893922" className="transition-colors hover:text-ink/70">
+              <EditableLink contentId="components-contact-ContactPage-7" href="tel:+919818893922" className="transition-colors hover:text-ink/90">
                 +91 98188 93922
               </EditableLink>
             </ContactItem>
@@ -121,7 +121,7 @@ export function ContactPage() {
                   >
                     <span className="block h-px w-10 bg-[#1F2B2A]/30" />
                     <p className="font-serif text-3xl">Thank you.</p>
-                    <p className="max-w-sm font-sans text-base leading-7 text-[#1F2B2A]/80">
+                    <p className="max-w-sm font-sans text-base leading-7 text-ink/90">
                       Your message has been received. We&apos;ll respond within
                       one business day with a direct answer.
                     </p>
@@ -202,7 +202,7 @@ export function ContactPage() {
                           value={message}
                           onChange={(e) => setMessage(e.target.value)}
                           placeholder="Briefly describe your matter…"
-                          className="w-full resize-none rounded-none border border-[#1F2B2A]/20 bg-[#1F2B2A]/[0.03] py-3.5 pb-9 pl-12 pr-4 font-sans text-sm text-[#1F2B2A] placeholder:text-[#1F2B2A]/50 transition-colors duration-200 focus:border-[#1F2B2A]/60 focus:outline-none"
+                          className="w-full resize-none rounded-none border border-[#1F2B2A]/20 bg-[#1F2B2A]/[0.03] py-3.5 pb-9 pl-12 pr-4 font-sans text-sm text-[#1F2B2A] placeholder:text-ink/70 transition-colors duration-200 focus:border-[#1F2B2A]/60 focus:outline-none"
                         />
                         <span className="pointer-events-none absolute bottom-3 right-4 font-sans text-xs text-[#1F2B2A]/60">
                           {message.length} / {MAX_MESSAGE}
@@ -247,16 +247,16 @@ export function ContactPage() {
         className="relative mx-6 flex shrink-0 flex-col items-center gap-2 border-t border-ink/15 py-1 text-center sm:mx-16 2xl:mx-auto 2xl:w-full 2xl:max-w-[88rem]"
       >
         <StaggerItem>
-          <p className="font-sans text-xs text-ink/70"><EditableText id="components-contact-ContactPage-13">{"© 2026. Avira Law. All rights reserved."}</EditableText></p>
+          <p className="font-sans text-xs text-ink/90"><EditableText id="components-contact-ContactPage-13">{"© 2026. Avira Law. All rights reserved."}</EditableText></p>
         </StaggerItem>
         <StaggerItem className="flex justify-center gap-6">
           <EditableLink contentId="components-contact-ContactPage-14" nextLink
             href="/disclaimer"
-            className="font-sans text-xs text-ink/70 transition-colors hover:text-ink"
+            className="font-sans text-xs text-ink/90 transition-colors hover:text-ink"
           ><EditableText id="components-contact-ContactPage-15">{"Disclaimer"}</EditableText></EditableLink>
           <EditableLink contentId="components-contact-ContactPage-16" nextLink
             href="/privacy-policy"
-            className="font-sans text-xs text-ink/70 transition-colors hover:text-ink"
+            className="font-sans text-xs text-ink/90 transition-colors hover:text-ink"
           ><EditableText id="components-contact-ContactPage-17">{"Privacy Policy"}</EditableText></EditableLink>
         </StaggerItem>
       </AnimatedSection>
@@ -311,7 +311,7 @@ function Field({ label, id, icon: Icon, required, ...props }: FieldProps) {
           id={id}
           name={id}
           required={required}
-          className="w-full rounded-none border border-[#1F2B2A]/20 bg-[#1F2B2A]/[0.03] py-3.5 pl-12 pr-4 font-sans text-sm text-[#1F2B2A] placeholder:text-[#1F2B2A]/50 transition-colors duration-200 focus:border-[#1F2B2A]/60 focus:outline-none"
+          className="w-full rounded-none border border-[#1F2B2A]/20 bg-[#1F2B2A]/[0.03] py-3.5 pl-12 pr-4 font-sans text-sm text-[#1F2B2A] placeholder:text-ink/70 transition-colors duration-200 focus:border-[#1F2B2A]/60 focus:outline-none"
           {...props}
         />
       </div>
