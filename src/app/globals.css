@@ -35,27 +35,27 @@ body {
 .site-typography {
   --text-xs: calc(0.875rem - 4px);
   --text-xs--line-height: 1.5;
-  --text-sm: calc(1rem - 4px);
+  --text-sm: calc(1rem - 5px);
   --text-sm--line-height: 1.5;
-  --text-base: calc(1.125rem - 4px);
+  --text-base: calc(1.125rem - 5px);
   --text-base--line-height: 1.6;
-  --text-lg: calc(1.25rem - 5px);
+  --text-lg: calc(1.25rem - 6px);
   --text-lg--line-height: 1.5;
-  --text-xl: calc(1.5rem - 6px);
+  --text-xl: calc(1.5rem - 7px);
   --text-xl--line-height: 1.4;
-  --text-2xl: calc(1.75rem - 6px);
+  --text-2xl: calc(1.75rem - 8px);
   --text-2xl--line-height: 1.35;
-  --text-3xl: calc(2.25rem - 8px);
+  --text-3xl: calc(2.25rem - 10px);
   --text-3xl--line-height: 1.2;
-  --text-4xl: calc(2.625rem - 8px);
+  --text-4xl: calc(2.625rem - 12px);
   --text-4xl--line-height: 1.15;
-  --text-5xl: calc(3.5rem - 10px);
+  --text-5xl: calc(3.5rem - 15px);
   --text-5xl--line-height: 1.1;
-  --text-6xl: calc(4.25rem - 12px);
+  --text-6xl: calc(4.25rem - 18px);
   --text-6xl--line-height: 1.05;
-  --text-7xl: calc(5rem - 14px);
+  --text-7xl: calc(5rem - 21px);
   --text-7xl--line-height: 1.05;
-  --text-8xl: calc(6.5rem - 16px);
+  --text-8xl: calc(6.5rem - 25px);
   --text-8xl--line-height: 1.05;
 }
 
