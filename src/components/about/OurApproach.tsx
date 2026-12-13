@@ -16,10 +16,10 @@ export function OurApproach() {
       </StaggerItem>
 
       <StaggerItem className="flex flex-col gap-5 lg:col-span-7">
-        <p className="font-sans text-base leading-7 text-ink/90"><EditableText id="components-about-OurApproach-2">{"We bring a high degree of engagement to the matters we undertake, drawing on the breadth of our experience and the depth of our expertise. We value the confidence placed in us by those we advise and represent."}</EditableText></p>
-        <p className="font-sans text-base leading-7 text-ink/90"><EditableText id="components-about-OurApproach-3">{"We place particular importance on the substance of our legal work. The strength of our advice and representation rests on a thorough command of the law, careful research and analysis, and precision in drafting and advocacy. The quality of what we deliver is, for us, the fullest expression of our expertise."}</EditableText></p>
-        <p className="font-sans text-base leading-7 text-ink/90"><EditableText id="components-about-OurApproach-4">{"An appreciation of the commercial and strategic dimensions of legal matters informs our practice. We consider the implications of legal decisions in their broader context, with an understanding of their significance both now and over time."}</EditableText></p>
-        <p className="font-sans text-base leading-7 text-ink/90"><EditableText id="components-about-OurApproach-5">{"We value directness in our professional relationships and candour in the views we express. Our emphasis is on clear and considered counsel, informed by sound professional judgment."}</EditableText></p>
+        <p className="font-sans text-base leading-7 text-ink/90"><EditableText id="components-about-OurApproach-2">{"We approach every engagement with discipline, independent judgment, close attention to detail and a commitment to the highest standards of legal practice."}</EditableText></p>
+        <p className="font-sans text-base leading-7 text-ink/90"><EditableText id="components-about-OurApproach-3">{"Our advice and representation draw on a thorough understanding of the law, rigorous research and analysis, with particular emphasis on the strength and clarity of our reasoning and precision in drafting and advocacy."}</EditableText></p>
+        <p className="font-sans text-base leading-7 text-ink/90"><EditableText id="components-about-OurApproach-4">{"Legal questions rarely exist in isolation. Our work takes into account the wider context in which they arise, including the immediate objectives of an engagement and the longer-term interests of those we advise."}</EditableText></p>
+        <p className="font-sans text-base leading-7 text-ink/90"><EditableText id="components-about-OurApproach-5">{"We value the relationships we build through our practice and the candour, mutual respect and trust that underpin them."}</EditableText></p>
       </StaggerItem>
     </Section>
   );
