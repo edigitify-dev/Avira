@@ -33,7 +33,7 @@ export default function JoinUsPage() {
             </StaggerItem>
             <div className="lg:py-2">
               <StaggerItem>
-                <p className="max-w-xl text-justify font-serif text-2xl leading-relaxed text-ink sm:text-3xl"><EditableText id="app-join-us-page-7">{"At Avira, the quality of our work and the culture in which we practise law matter equally"}</EditableText></p>
+                <p className="max-w-xl text-justify font-serif text-2xl leading-relaxed text-ink sm:text-3xl"><EditableText id="app-join-us-page-7">{"At Avira, the quality of our work and the culture in which we practise law matter equallyR"}</EditableText></p>
               </StaggerItem>
               <StaggerItem>
                 <p className="mt-7 max-w-xl font-sans text-sm leading-8 text-ink/90 sm:text-base"><EditableText id="app-join-us-page-8">{"We value depth of expertise, independence of thought and the willingness to bring a considered point of view to the work. We place importance on deepening our understanding of our practice areas and engaging with developments in the law that inform and shape our work."}</EditableText></p>
@@ -56,7 +56,7 @@ export default function JoinUsPage() {
                 <p className="max-w-xl font-sans text-base leading-8 text-ink/90"><EditableText id="app-join-us-page-12">{"We welcome applications from lawyers at different levels of experience. If you would like to be considered, please write to"}</EditableText><EditableText id="app-join-us-page-13" dynamic>{" "}</EditableText>
                   <EditableLink contentId="app-join-us-page-14" href={`mailto:${careersEmail}`} className="font-medium text-forest underline decoration-forest/40 underline-offset-4 outline-offset-4 hover:decoration-forest focus-visible:outline-2 focus-visible:outline-forest">
                     <EditableText id="app-join-us-page-15" dynamic>{careersEmail}</EditableText>
-                  </EditableLink><EditableText id="app-join-us-page-16" dynamic>{" "}</EditableText><EditableText id="app-join-us-page-17">{"with your CV. A short note about the work that interests you is welcome."}</EditableText></p>
+                  </EditableLink><EditableText id="app-join-us-page-16" dynamic>{" "}</EditableText><EditableText id="app-join-us-page-17">{"with your CV. We encourage applicants to include a short note on their experience and practice interests."}</EditableText></p>
               </StaggerItem>
               <StaggerItem>
                 <EditableLink contentId="app-join-us-page-18"
