@@ -10,7 +10,7 @@ export function TeamSection() {
           <h2 className="font-serif text-4xl italic leading-tight text-ink sm:text-5xl"><EditableText id="components-TeamSection-2">{"We are growing."}</EditableText></h2>
         </StaggerItem>
         <StaggerItem>
-          <p className="mt-5 font-sans text-base leading-7 text-ink/90"><EditableText id="components-TeamSection-3">{"Avira Law is building a team of lawyers who approach the law with depth, precision and sound judgment."}</EditableText></p>
+          <p className="mt-5 text-center! font-sans text-base leading-7 text-ink/90"><EditableText id="components-TeamSection-3">{"Avira Law is building a team of lawyers who approach the law with depth, precision and sound judgment."}</EditableText></p>
         </StaggerItem>
       </div>
     </Section>
