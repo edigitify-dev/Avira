@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { BrandWatermark } from "@/components/BrandWatermark";
 import { EditableText, EditableLink } from "@/components/cms/Editable";
 import { Section } from "@/components/Section";
 import { StaggerItem } from "@/components/motion/StaggerItem";
@@ -6,18 +6,14 @@ import { StaggerItem } from "@/components/motion/StaggerItem";
 export function AboutSection() {
   return (
     <Section
-      theme="white"
+      theme="ivory"
       stagger
       staggerChildren={0.15}
-      className="isolate grid items-center overflow-hidden pb-64 sm:pb-80 lg:min-h-[48rem] lg:grid-cols-2 lg:gap-24 lg:pb-32"
+      className="isolate grid items-center overflow-hidden lg:grid-cols-2 lg:gap-24"
     >
-      <Image
-        src="/bwh.png"
-        alt=""
-        aria-hidden="true"
-        fill
-        sizes="100vw"
-        className="pointer-events-none -z-10 select-none object-contain object-bottom lg:object-cover lg:object-center"
+      <BrandWatermark
+        tone="deep-teal"
+        className="left-3/4 top-1/2 w-[min(64rem,125vw)] -translate-x-1/2 -translate-y-1/2"
       />
 
       <StaggerItem className="relative max-w-lg">

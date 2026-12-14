@@ -20,7 +20,7 @@ export function AboutHero() {
         sizes="100vw"
         loading="eager"
         fetchPriority="high"
-        className="pointer-events-none -z-10 select-none object-contain object-bottom lg:object-cover lg:object-center"
+        className="pointer-events-none -z-10 select-none object-contain object-bottom opacity-50 lg:object-cover lg:object-center"
       />
 
       <StaggerItem className="relative lg:col-span-5">

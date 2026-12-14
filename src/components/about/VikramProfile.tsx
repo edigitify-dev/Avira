@@ -5,7 +5,7 @@ import { StaggerItem } from "@/components/motion/StaggerItem";
 
 const VIKRAM_EMAIL = "vikram@aviralaw.com";
 const VIKRAM_LINKEDIN = "https://www.linkedin.com/in/shah-vikram/";
-const VIKRAM_PHOTO = "/img.jpg";
+const VIKRAM_PHOTO = "/vikram.jpg";
 const VIKRAM_INTRO =
   "Vikram Shah is the Founding Partner of Avira Law and has over 11 years of experience across contentious, transactional and advisory work. He advises and represents Indian and global clients on corporate, commercial and regulatory matters.";
 export const VIKRAM_BIO =
@@ -40,7 +40,7 @@ export function VikramProfile() {
                   alt="Vikram Shah, Founding Partner"
                   fill
                   sizes="(min-width: 1536px) 448px, (min-width: 768px) 38vw, 100vw"
-                  className="object-cover grayscale"
+                  className="object-cover object-top grayscale transition-[filter] duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] hover:grayscale-0 motion-reduce:transition-none"
                 />
               </div>
             </div>

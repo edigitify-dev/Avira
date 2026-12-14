@@ -19,7 +19,7 @@ export function Hero() {
         sizes="100vw"
         loading="eager"
         fetchPriority="high"
-        className="pointer-events-none -z-10 select-none object-cover"
+        className="pointer-events-none -z-10 select-none object-cover opacity-50"
       />
 
       <StaggerItem className="lg:col-span-6 lg:col-start-4">
