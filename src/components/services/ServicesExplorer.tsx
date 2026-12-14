@@ -3,7 +3,7 @@ import { ArrowUpRight } from "lucide-react";
 import { Section } from "@/components/Section";
 import { practiceAreas } from "./practiceAreas";
 
-const FIRM_PROFILE_URL = "/Avira_Law_Practice_Profile-2.pdf";
+const FIRM_PROFILE_URL = "/Avira_Law_Practice_Profile.pdf";
 
 export function ServicesExplorer() {
   return (

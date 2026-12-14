@@ -88,7 +88,7 @@ export function ContactPage() {
               <span className="block font-semibold"><EditableText id="components-contact-ContactPage-8">{"Office:"}</EditableText></span>
               <span className="mt-1 block leading-7">
                 <strong className="font-semibold"><EditableText id="components-contact-ContactPage-9">{"Avira Law"}</EditableText></strong>
-                <br /><EditableText id="components-contact-ContactPage-10">{"Floor 19, C-001/A2, Berger Towers"}</EditableText><br /><EditableText id="components-contact-ContactPage-11">{"Sector 16B, Noida, Uttar Pradesh"}</EditableText></span>
+                <br /><EditableText id="components-contact-ContactPage-10">{"Floor 19, C-001/A2, Berger Towers"}</EditableText><br /><EditableText id="components-contact-ContactPage-11">{"Sector 16B, Noida, Uttar Pradesh - 201301, India"}</EditableText></span>
             </ContactItem>
           </StaggerItem>
         </AnimatedSection>
