@@ -23,7 +23,7 @@ export function Hero() {
       />
 
       <StaggerItem className="lg:col-span-6 lg:col-start-4">
-        <h1 className="font-serif text-2xl leading-[1.35] text-ink sm:text-3xl lg:text-[calc(2.25rem_+_var(--site-font-increase))] lg:leading-[1.22]"><EditableText id="components-Hero-1">{"Avira draws on strength and resolve, bringing a considered perspective to the practice of law, grounded in principle and guided by purpose."}</EditableText></h1>
+        <h1 className="font-serif text-2xl leading-[1.35] text-ink sm:text-3xl lg:text-[calc(2.25rem_+_var(--site-font-increase))] lg:leading-[1.22]"><EditableText id="components-Hero-1">{"Avira draws on strength and resolve, bringing a considered perspective to the practice of law, grounded in principle and guided by purpose"}</EditableText></h1>
       </StaggerItem>
     </Section>
   );

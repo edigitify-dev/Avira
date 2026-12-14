@@ -67,7 +67,7 @@ export function ContactPage() {
         >
           <StaggerItem className="flex flex-col gap-6">
             <h1 className="font-serif text-[calc(2.75rem_-_2px_+_var(--site-font-increase))] leading-[1.08] text-ink sm:text-[calc(3.25rem_-_2px_+_var(--site-font-increase))] lg:text-6xl"><EditableText id="components-contact-ContactPage-1">{"Contact Us"}</EditableText></h1>
-            <p className="max-w-md font-sans text-base leading-7 text-ink/90"><EditableText id="components-contact-ContactPage-2">{"For new matters and general enquiries, please get in touch:"}</EditableText></p>
+            <p className="max-w-md font-sans text-base leading-7 text-ink/90"><EditableText id="components-contact-ContactPage-2">{"For enquiries or further information, please get in touch:"}</EditableText></p>
           </StaggerItem>
 
           <StaggerItem className="flex flex-col gap-5">
@@ -120,7 +120,7 @@ export function ContactPage() {
                     className="flex min-h-[26rem] flex-col justify-center gap-5"
                   >
                     <span className="block h-px w-10 bg-[#1F2B2A]/30" />
-                    <p className="font-serif text-3xl">Thank you.</p>
+                    <p className="font-serif text-3xl">Thank you</p>
                     <p className="max-w-sm font-sans text-base leading-7 text-ink/90">
                       Your message has been received. We&apos;ll respond within
                       one business day with a direct answer.

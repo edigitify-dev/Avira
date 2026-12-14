@@ -34,7 +34,7 @@ export type Insight = {
 export const insights: Insight[] = [
   {
     slug: "competition-strategy-before-the-deal",
-    title: "Competition strategy begins before the deal.",
+    title: "Competition strategy begins before the deal",
     date: "2026-10-28",
     category: "Merger Control",
     summary: "Why the most useful competition questions belong at the beginning of a transaction, alongside its commercial ambitions.",
@@ -74,7 +74,7 @@ export const insights: Insight[] = [
   },
   {
     slug: "a-clearer-record-for-complex-disputes",
-    title: "A clearer record. A stronger starting point.",
+    title: "A clearer record. A stronger starting point",
     date: "2026-10-21",
     category: "Litigation & Enforcement",
     summary: "A perspective on turning a complicated commercial history into a focused, intelligible dispute narrative.",
@@ -114,7 +114,7 @@ export const insights: Insight[] = [
   },
   {
     slug: "compliance-that-fits-the-business",
-    title: "Compliance that fits the way a business works.",
+    title: "Compliance that fits the way a business works",
     date: "2026-10-14",
     category: "Counselling & Compliance",
     summary: "Moving from a policy on the shelf to useful conversations at the moments that matter.",
@@ -154,7 +154,7 @@ export const insights: Insight[] = [
   },
   {
     slug: "asking-better-questions-about-digital-markets",
-    title: "Asking better questions about digital markets.",
+    title: "Asking better questions about digital markets",
     date: "2026-10-07",
     category: "Policy & Advocacy",
     summary: "Looking beyond familiar labels to understand the different relationships inside a digital ecosystem.",
@@ -194,7 +194,7 @@ export const insights: Insight[] = [
   },
   {
     slug: "the-commercial-story-behind-a-joint-venture",
-    title: "The commercial story behind a joint venture.",
+    title: "The commercial story behind a joint venture",
     date: "2026-09-23",
     category: "Merger Control",
     summary: "Understanding the shared ambition, separate interests and practical design of a proposed collaboration.",
@@ -234,7 +234,7 @@ export const insights: Insight[] = [
   },
   {
     slug: "making-space-for-meaningful-consultation",
-    title: "Making space for meaningful consultation.",
+    title: "Making space for meaningful consultation",
     date: "2026-09-09",
     category: "Policy & Advocacy",
     summary: "How a focused, evidence-led submission can bring an industry’s practical experience into a wider policy conversation.",
