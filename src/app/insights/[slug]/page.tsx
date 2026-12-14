@@ -106,7 +106,7 @@ export default async function InsightDetailPage({ params, searchParams }: Insigh
               <div className="min-w-0 max-w-3xl">
                 <StaggerItem>
                   {insight.image && <div className="relative mb-10 aspect-[16/10] overflow-hidden bg-cream"><EditableImage contentId="article-cover" src={insight.image} alt={insight.imageAlt || insight.title} fill unoptimized sizes="(max-width: 1024px) 100vw, 65vw" className="object-cover" /></div>}
-                  <p className="font-serif text-2xl leading-relaxed text-ink sm:text-[calc(2rem_-_2px_+_var(--site-font-increase))]"><EditableText id="app-insights--slug--page-13" dynamic>{insight.introduction}</EditableText></p>
+                  <p className="text-justify font-serif text-2xl leading-relaxed text-ink sm:text-[calc(2rem_-_2px_+_var(--site-font-increase))]"><EditableText id="app-insights--slug--page-13" dynamic>{insight.introduction}</EditableText></p>
                   {insight.takeaways.length > 0 && <div className="my-12 bg-cream/60 p-7 sm:p-9">
                     <h2 className="font-sans text-xs font-semibold uppercase tracking-[0.2em] text-forest"><EditableText id="app-insights--slug--page-14">{"At a glance"}</EditableText></h2>
                     <ul className="mt-6 space-y-5">

@@ -19,7 +19,7 @@ export function OurStorySection() {
         <p className="mt-5 font-sans text-base leading-7 text-ink/90"><EditableText id="components-about-OurStorySection-4">{"A decade later, the practice has grown into a pan-India bench with cross-border reach, but the operating principle hasn't moved. Every engagement is still built around direct access, plain-spoken advice, and outcomes the client can point to."}</EditableText></p>
 
         <blockquote className="mt-9 border-l-2 border-rust py-1 pl-6">
-          <p className="font-serif text-xl italic leading-relaxed text-ink"><EditableText id="components-about-OurStorySection-5">{"“We built Avira around a simple idea, that legal counsel should feel like a partner in the room, not a vendor on retainer.”"}</EditableText></p>
+          <p className="text-justify font-serif text-xl italic leading-relaxed text-ink"><EditableText id="components-about-OurStorySection-5">{"“We built Avira around a simple idea, that legal counsel should feel like a partner in the room, not a vendor on retainer.”"}</EditableText></p>
           <footer className="mt-4 font-sans text-xs font-medium uppercase tracking-[0.15em] text-ink/90"><EditableText id="components-about-OurStorySection-6">{"Arjun Malhotra — Managing Partner"}</EditableText></footer>
         </blockquote>
       </StaggerItem>

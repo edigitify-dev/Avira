@@ -91,7 +91,7 @@ export function TestimonialSection() {
               exit={{ opacity: 0, y: -16 }}
               transition={transitionPremium}
             >
-              <p className="max-w-2xl font-serif text-3xl leading-snug text-cream sm:text-4xl">
+              <p className="max-w-2xl text-justify font-serif text-3xl leading-snug text-cream sm:text-4xl">
                 {current.quote}
               </p>
             </motion.div>

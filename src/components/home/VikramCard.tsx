@@ -18,7 +18,7 @@ export function VikramCard() {
       </StaggerItem>
 
       <StaggerItem className="lg:col-span-7">
-        <p className="font-serif text-2xl leading-[1.4] text-ink sm:text-[calc(2rem_-_2px_+_var(--site-font-increase))]"><EditableText id="components-home-VikramCard-4" dynamic>{VIKRAM_BIO}</EditableText></p>
+        <p className="text-justify font-serif text-2xl leading-[1.4] text-ink sm:text-[calc(2rem_-_2px_+_var(--site-font-increase))]"><EditableText id="components-home-VikramCard-4" dynamic>{VIKRAM_BIO}</EditableText></p>
         <EditableLink contentId="components-home-VikramCard-5" nextLink
           href="/about#vikram"
           className="mt-10 inline-flex items-center gap-2 border border-forest/35 px-6 py-3 font-sans text-sm font-medium text-forest outline-offset-4 transition-colors hover:border-forest hover:bg-forest hover:text-cream focus-visible:outline-2 focus-visible:outline-forest motion-reduce:transition-none"

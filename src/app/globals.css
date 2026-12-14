@@ -70,6 +70,11 @@ body {
   --site-font-increase: var(--site-paragraph-font-increase);
 }
 
+/* Justify body copy while preserving serif headings and eyebrow labels. */
+.site-typography p:not(.uppercase):not(.font-serif) {
+  text-align: justify;
+}
+
 /* Inherited paragraph sizes also gain 1px; text utilities take precedence. */
 @layer base {
   .site-typography p {
