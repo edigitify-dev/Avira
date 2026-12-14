@@ -8,6 +8,16 @@ import { AnimatedSection } from "@/components/motion/AnimatedSection";
 import { StaggerItem } from "@/components/motion/StaggerItem";
 import { practiceAreas } from "@/components/services/practiceAreas";
 
+const footerPracticeAreas = [
+  "litigation",
+  "arbitration",
+  "white-collar",
+  "corporate-commercial",
+  "corporate-governance",
+  "technology-data-privacy",
+  "employment",
+].flatMap((slug) => practiceAreas.filter((area) => area.slug === slug));
+
 const quickLinks = [
   { label: "Home", href: "/" },
   { label: "About Us", href: "/about" },
@@ -70,7 +80,7 @@ export function Footer() {
         <StaggerItem>
           <p className="font-sans text-xs font-medium uppercase tracking-[0.15em] text-cream/90"><EditableText id="components-Footer-8" scope="site">{"Expertise"}</EditableText></p>
           <ul className="mt-5 flex flex-col gap-3">
-            {practiceAreas.map((item) => (
+            {footerPracticeAreas.map((item) => (
               <li key={item.slug}>
                 <EditableLink contentId="components-Footer-9" scope="site" nextLink
                   href={`/services#${item.slug}`}
