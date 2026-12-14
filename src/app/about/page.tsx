@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { AboutHero } from "@/components/about/AboutHero";
 import { OurApproach } from "@/components/about/OurApproach";
-import { ValuesSection } from "@/components/about/ValuesSection";
 import { VikramProfile } from "@/components/about/VikramProfile";
 import { TeamSection } from "@/components/TeamSection";
 import { Footer } from "@/components/Footer";
@@ -18,7 +17,6 @@ export default function AboutPage() {
       <AboutHero />
       <OurApproach />
       <VikramProfile />
-      <ValuesSection />
       <TeamSection />
       <Footer />
     </div>
