@@ -33,7 +33,7 @@ export default function JoinUsPage() {
             </StaggerItem>
             <div className="lg:py-2">
               <StaggerItem>
-                <p className="max-w-xl text-justify font-serif text-2xl leading-relaxed text-ink sm:text-3xl"><EditableText id="app-join-us-page-7">{"At Avira, the quality of our work and the culture in which we practise law matter equallyR"}</EditableText></p>
+                <p className="max-w-xl text-justify font-serif text-2xl leading-relaxed text-ink sm:text-3xl"><EditableText id="app-join-us-page-7">{"At Avira, the quality of our work and the culture in which we practise law matter equally"}</EditableText></p>
               </StaggerItem>
               <StaggerItem>
                 <p className="mt-7 max-w-xl font-sans text-sm leading-8 text-ink/90 sm:text-base"><EditableText id="app-join-us-page-8">{"We value depth of expertise, independence of thought and the willingness to bring a considered point of view to the work. We place importance on deepening our understanding of our practice areas and engaging with developments in the law that inform and shape our work."}</EditableText></p>
