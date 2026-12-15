@@ -33,13 +33,13 @@ export default function JoinUsPage() {
             </StaggerItem>
             <div className="lg:py-2">
               <StaggerItem>
-                <p className="max-w-xl text-justify font-serif text-2xl leading-relaxed text-ink sm:text-3xl"><EditableText id="app-join-us-page-7">{"At Avira, the quality of our work and the culture in which we practise law matter equally"}</EditableText></p>
+                <p className="max-w-xl text-justify font-serif text-2xl leading-relaxed text-ink sm:text-3xl"><EditableText id="app-join-us-page-7">{"At Avira, how we work is as important as the work we do"}</EditableText></p>
               </StaggerItem>
               <StaggerItem>
-                <p className="mt-7 max-w-xl font-sans text-sm leading-8 text-ink/90 sm:text-base"><EditableText id="app-join-us-page-8">{"We value depth of expertise, independence of thought and the willingness to bring a considered point of view to the work. We place importance on deepening our understanding of our practice areas and engaging with developments in the law that inform and shape our work."}</EditableText></p>
+                <p className="mt-7 max-w-xl font-sans text-sm leading-8 text-ink/90 sm:text-base"><EditableText id="app-join-us-page-8">{"The strength of a firm lies in the quality of its practice, its people and the culture they create. Our emphasis is on professional excellence and a working environment that encourages continued intellectual and professional growth."}</EditableText></p>
               </StaggerItem>
               <StaggerItem>
-                <p className="mt-5 max-w-xl font-sans text-sm leading-8 text-ink/90 sm:text-base"><EditableText id="app-join-us-page-9">{"Our professional relationships are grounded in mutual respect and trust. We regard collegiality, generosity in sharing knowledge and experience, and recognition of individual contributions as integral to the professional culture at Avira."}</EditableText></p>
+                <p className="mt-5 max-w-xl font-sans text-sm leading-8 text-ink/90 sm:text-base"><EditableText id="app-join-us-page-9">{"We value collegiality and professional relationships founded on mutual respect, candour and trust."}</EditableText></p>
               </StaggerItem>
             </div>
           </div>
