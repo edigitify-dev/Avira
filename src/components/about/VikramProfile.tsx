@@ -17,8 +17,11 @@ const biography = [
   "Vikram regularly appears before the Supreme Court of India and various High Courts in commercial disputes and arbitration-related proceedings, including challenges to arbitral awards, enforcement and execution of domestic awards, and recognition and enforcement of foreign awards.",
   "His white-collar and regulatory practice encompasses matters involving money laundering, foreign exchange violations, bribery, corruption and other economic offences. He represents companies, directors and promoters in investigations by the Enforcement Directorate and the Economic Offences Wing, and in proceedings before adjudicating authorities, appellate tribunals and courts. He also conducts internal and forensic investigations for multinational companies involving allegations of corporate fraud, misappropriation of funds and compliance failures.",
   "Vikram advises on corporate and commercial transactions, investments, joint ventures and other business arrangements, including transaction structuring and the drafting and negotiation of agreements. His advisory work extends to corporate governance, directors’ duties and liabilities, contractual risk allocation, and statutory and regulatory compliance. His background in commercial disputes and regulatory enforcement informs his approach to transactional and corporate advisory matters.",
-  "Prior to founding Avira Law, Vikram was a Principal Associate at Cyril Amarchand Mangaldas. He previously practised with Shardul Amarchand Mangaldas and DSK Legal.",
+  "Prior to founding Avira Law, Vikram practised with Cyril Amarchand Mangaldas, Shardul Amarchand Mangaldas and DSK Legal."
 ];
+
+
+
 
 export function VikramProfile() {
   return (
