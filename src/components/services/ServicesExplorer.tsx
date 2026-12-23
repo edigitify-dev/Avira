@@ -21,7 +21,8 @@ export function ServicesExplorer() {
 
           <EditableLink contentId="components-services-ServicesExplorer-3"
             href={FIRM_PROFILE_URL}
-            download="Avira Law Practice Profile.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
             className="mt-9 inline-flex w-max shrink-0 items-center gap-3 whitespace-nowrap bg-cream px-4 py-4 font-sans text-sm font-medium text-ink outline-offset-4 transition-colors hover:bg-paper focus-visible:outline-2 focus-visible:outline-cream motion-reduce:transition-none"
           >
             <span><EditableText id="components-services-ServicesExplorer-4">{"View the full firm profile"}</EditableText></span>
