@@ -22,7 +22,7 @@ const quickLinks = [
   { label: "Home", href: "/" },
   { label: "About Us", href: "/about" },
   { label: "Our Expertise", href: "/services" },
-  { label: "Insights", href: "/insights" },
+  // Temporarily hidden: { label: "Insights", href: "/insights" },
   { label: "Join Us", href: "/join-us" },
   { label: "Contact Us", href: "/contact" },
 ];
