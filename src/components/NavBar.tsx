@@ -10,7 +10,7 @@ const links = [
   { label: "Home", href: "/" },
   { label: "About Us", href: "/about" },
   { label: "Our Expertise", href: "/services" },
-  // Temporarily hidden: { label: "Insights", href: "/insights" },
+  { label: "Insights", href: "/insights" },
   { label: "Join Us", href: "/join-us" },
   { label: "Contact Us", href: "/contact" },
 ];
