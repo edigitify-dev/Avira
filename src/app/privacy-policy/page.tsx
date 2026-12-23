@@ -145,7 +145,7 @@ export default function PrivacyPolicyPage() {
     <div className="flex flex-col flex-1">
       <LegalPage
         title="Privacy Policy"
-        lastUpdated="25 November 2026"
+        lastUpdated="23 December 2026"
         intro={"Avira Law (“Avira”, “we”, “us” or “our”) respects the privacy of individuals who visit our website or otherwise communicate with us digitally."}
         blocks={blocks}
       />
