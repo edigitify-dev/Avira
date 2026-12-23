@@ -35,6 +35,8 @@ Set these values in the hosting platform's runtime environment, then redeploy:
 | `ADMIN_USERNAME` | Administrator username |
 | `ADMIN_PASSWORD_HASH` | Complete hash produced by `npm run cms:credentials` |
 | `APP_URL` | Optional canonical origin, such as `https://aviralaw.com`; omit the path |
+| `BREVO_API_KEY` | Brevo API key for contact form notifications |
+| `CONTACT_FROM_EMAIL` | Verified sender address in Brevo, such as `website@aviralaw.com` |
 
 Use HTTPS in production. Admin cookies are HttpOnly, SameSite Strict, and Secure in production. Sessions expire after eight hours and are revoked on sign-out. Updating the username or password hash invalidates existing sessions. The admin pages are excluded from search indexing; the API separately authenticates every enquiry read and update.
 
@@ -58,10 +60,10 @@ Articles persist in `cms_insights`. A one-time import preserves the existing sam
 
 ### Enquiry workflow
 
-- `/contact` saves the sender's name, email, optional organisation and phone, message, and submission time in Neon. Success is displayed only after the database confirms the save.
+- `/contact` saves the sender's name, email, optional organisation and phone, message, and submission time in Neon, then emails the enquiry to `info@aviralaw.com`. Success is displayed after both saving and email delivery succeed. Configure `BREVO_API_KEY` and `CONTACT_FROM_EMAIL` in the hosting platform; verify the sender domain and sender address in Brevo.
 - Requests are validated on the server, capped in size, checked for same-origin submission, and rate limited. A honeypot field filters basic automated spam. Retrying the same submission uses its original request ID to avoid duplicate records.
 - `/admin/enquiries` provides search, status filters, pagination, full enquiry details, and status tracking. Opening a new enquiry marks it as read. Enquiries can be marked as replied or archived; archiving preserves the record. Permanent deletion is available from the detail panel and requires confirmation.
-- “Reply by email” opens the administrator's email application. The website does not send emails automatically. Mark a message as replied after sending the response.
+- “Reply by email” opens the administrator's email application. Mark a message as replied after sending the response.
 - Enquiries are stored in Neon, not browser storage or the website filesystem. There are no sample records in the inbox.
 
 The previous contact form only displayed a simulated success state. It did not save submissions, so older messages cannot be recovered from this repository. New messages are captured after Neon is connected.
