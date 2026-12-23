@@ -23,7 +23,6 @@ export default function InsightsPage() {
             </StaggerItem>
             <StaggerItem>
               <h2 className="font-serif text-4xl leading-tight text-forest sm:text-5xl"><EditableText id="app-insights-coming-soon-title">{"Coming soon"}</EditableText></h2>
-              <p className="mt-5 max-w-md font-sans text-base leading-8 text-ink/90"><EditableText id="app-insights-coming-soon-description">{"Our perspectives and updates will be published here soon."}</EditableText></p>
             </StaggerItem>
           </div>
         </Section>

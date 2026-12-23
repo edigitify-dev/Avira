@@ -11,7 +11,6 @@ export function InsightsPreview() {
 
       <StaggerItem>
         <p className="font-serif text-3xl leading-tight text-forest sm:text-4xl"><EditableText id="components-home-InsightsPreview-coming-soon">{"Coming soon"}</EditableText></p>
-        <p className="mt-4 max-w-xl font-sans text-base leading-8 text-ink/90"><EditableText id="components-home-InsightsPreview-coming-soon-description">{"Our perspectives and updates will be published here soon."}</EditableText></p>
       </StaggerItem>
 
       <StaggerItem>
