@@ -22,8 +22,8 @@ const montserrat = Montserrat({
 });
 
 export const metadata: Metadata = {
-  title: "Avira Law | Legal Platform",
-  description: "Avira Legal Platform",
+  title: "Avira Law",
+  description: "Avira Law",
 };
 
 export default async function RootLayout({
