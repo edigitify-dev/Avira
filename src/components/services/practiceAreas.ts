@@ -11,48 +11,48 @@ export const practiceAreas: PracticeArea[] = [
     index: "01",
     title: "Litigation",
     description:
-      "Representation in civil, commercial, corporate and regulatory disputes before courts, tribunals and statutory authorities, including the NCLT and NCLAT, High Courts and the Supreme Court of India. The practice spans disputes arising from commercial and corporate relationships, regulatory action and intellectual property, together with writ and constitutional proceedings, statutory appeals, recovery and enforcement, and urgent interim relief.",
+      "Representation in civil, commercial, corporate, constitutional, and regulatory matters before courts, tribunals, and statutory authorities, including the Supreme Court of India, High Courts, the NCLT, and the NCLAT. The practice spans disputes across diverse areas of law and industry sectors, including those arising from contractual and commercial arrangements, corporate transactions, shareholder and joint venture relationships, and administrative and regulatory action. The practice covers pre-litigation advice and strategy, applications for interim and injunctive relief, trial and appellate proceedings, writ proceedings, statutory appeals, and execution and enforcement.",
   },
   {
     slug: "arbitration",
     index: "02",
     title: "Arbitration",
     description:
-      "Representation in domestic and international commercial arbitration, including institutional and ad hoc arbitrations, and investment treaty arbitration. The practice advises on pre-arbitration strategy and interim relief, represents clients through arbitral proceedings, and handles related court proceedings, including challenges to awards and recognition and enforcement.",
+      "Representation in domestic and international commercial arbitration, including institutional and ad hoc arbitrations, and investment treaty arbitration. The practice advises on dispute resolution clauses and pre-arbitration strategy and represents clients throughout arbitral proceedings. It also handles arbitration-related court proceedings, including applications for interim relief, challenges to arbitral awards, enforcement of domestic awards, and recognition and enforcement of foreign awards.",
   },
   {
     slug: "corporate-commercial",
     index: "03",
     title: "Corporate & Commercial",
     description:
-      "Corporate, transactional and commercial matters across the life of a business. The practice covers acquisitions and investments, joint ventures and shareholder arrangements, reorganisations, commercial agreements, and all stages of a transaction, including structuring, legal due diligence, negotiation, documentation and closing.",
+      "Advice on acquisitions and investments, joint ventures and shareholder arrangements, corporate reorganisations, and commercial agreements. The practice covers all stages of a transaction, from structuring and legal due diligence to negotiation, documentation, and closing. It also advises on corporate structures, foreign investment, and ongoing corporate and regulatory compliance.",
   },
   {
     slug: "white-collar",
     index: "04",
-    title: "White Collar, Investigations & Regulatory Enforcement",
+    title: "White-Collar, Investigations & Regulatory Enforcement",
     description:
-      "Advice and representation in white-collar, criminal and regulatory enforcement matters involving companies, directors, promoters and individuals, including economic offences, anti-corruption, money laundering, foreign exchange and securities-related matters. The practice advises and represents clients at all stages of enforcement proceedings, from initial investigations through adjudication, trial and appeal. It also undertakes internal and regulatory investigations involving corporate fraud, financial irregularities, misconduct and compliance failures.",
+      "Advice and representation for companies, directors, promoters, and individuals in white-collar criminal and regulatory enforcement matters involving economic offences, bribery and corruption, money laundering, foreign exchange contraventions, and violations of securities laws. The practice extends from investigations to adjudication, trial, and appeal, as applicable. It also undertakes internal investigations involving corporate fraud, financial irregularities, misconduct, and compliance failures.",
   },
   {
     slug: "corporate-governance",
     index: "05",
     title: "Corporate Governance",
     description:
-      "Counsel to boards, audit committees, independent directors and promoters on corporate governance and decision-making, including board and committee composition, directors’ duties and liability, related party transactions, disclosure and insider trading frameworks, governance reviews, and ESG and BRSR reporting.",
+      "Counsel to boards, audit committees, independent directors, and promoters on corporate governance, decision-making, and regulatory obligations. Key areas of work include board and committee composition, directors’ duties and liabilities, related-party transactions, governance reviews, disclosure and insider trading requirements, and ESG disclosures, including Business Responsibility and Sustainability Reporting (BRSR).",
   },
   {
     slug: "technology-data-privacy",
     index: "06",
     title: "Technology & Data Privacy",
     description:
-      "Advice on legal, regulatory and commercial issues relating to technology, digital businesses and data protection. The practice advises on technology transactions and contracts, digital products and platforms, emerging technologies and sector-specific regulatory requirements. Its privacy and data protection capabilities include data governance, privacy audits, cybersecurity, and compliance with the Digital Personal Data Protection Act, 2023, as well as other applicable laws.",
+      "Advice on legal, regulatory, and commercial matters relating to technology and digital businesses, including technology transactions, licensing and commercial arrangements, digital products and platforms, emerging technologies, and sector-specific regulation. The practice also covers data governance, privacy audits, cybersecurity obligations, and compliance with the Digital Personal Data Protection Act, 2023, and other applicable laws.",
   },
   {
     slug: "employment",
     index: "07",
     title: "Employment",
     description:
-      "Advice on employment, workplace and industrial relations matters across the employment relationship. The practice covers senior appointments and exits, compensation and incentive arrangements, workforce issues arising from transactions and restructurings, labour law compliance, workplace conduct and disputes.",
+      "Advice and representation in employment, workplace, and industrial relations matters. The practice covers employment agreements, executive appointments and separations, compensation and incentive arrangements, workforce issues arising from transactions and restructurings, labour law compliance, workplace policies and conduct, and employment-related disputes.",
   },
 ];
